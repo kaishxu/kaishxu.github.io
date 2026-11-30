@@ -2,6 +2,9 @@
 title:          "Reasoning Like a Doctor: Improving Medical Dialogue Systems via Diagnostic Reasoning Process Alignment"
 date:           2024-08-01 00:00:00 +0800
 selected:       true
+home_topic:     "Medical AI"
+home_venue:     "ACL 2024 Findings"
+home_summary:   "Aligns medical dialogue responses with clinicians’ diagnostic reasoning and makes the reasoning behind them explicit."
 pub:            "Findings of the Association for Computational Linguistics: ACL 2024"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Findings</span>'
 pub_date:       ""

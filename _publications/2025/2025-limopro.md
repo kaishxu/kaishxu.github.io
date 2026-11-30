@@ -1,7 +1,10 @@
 ---
 title:          "LIMOPro: Reasoning Refinement for Efficient and Effective Test-time Scaling"
 date:           2025-09-20 00:00:00 +0800
-selected:       false
+selected:       true
+home_topic:     "Agentic Reasoning"
+home_venue:     "NeurIPS 2025"
+home_summary:   "Uses perplexity to refine reasoning chains and balance accuracy with test-time compute."
 pub:            "The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-danger">Poster</span>'
 pub_date:       ""

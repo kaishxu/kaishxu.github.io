@@ -1,7 +1,7 @@
 ---
 title:          "Medical Dialogue Generation via Dual Flow Modeling"
 date:           2023-07-01 00:00:00 +0800
-selected:       true
+selected:       false
 pub:            "Findings of the Association for Computational Linguistics: ACL 2023"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Findings</span>'
 pub_date:       ""
