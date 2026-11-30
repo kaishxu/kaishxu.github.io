@@ -54,17 +54,32 @@ h1, h2, h3, h4, h5, h6,
 
 .text-profile-bio a:any-link {
     color: inherit;
-    text-decoration: underline;
-    text-decoration-color: var(--bio-link-line);
-    text-decoration-thickness: 1px;
-    text-underline-offset: .18em;
-    transition: color .15s ease, text-decoration-color .15s ease;
+    text-decoration: none;
+    background-image: linear-gradient(var(--bio-link-color), var(--bio-link-color)),
+                      linear-gradient(var(--bio-link-line), var(--bio-link-line));
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    background-size: 0 2px, 100% 1px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
 }
 
 .text-profile-bio a:any-link:hover,
 .text-profile-bio a:any-link:focus {
     color: var(--bio-link-color);
-    text-decoration-color: currentColor;
+    background-size: 100% 2px, 100% 1px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .text-profile-bio a:any-link {
+        transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
+    }
+}
+
+@media (forced-colors: active) {
+    .text-profile-bio a:any-link {
+        text-decoration: underline;
+    }
 }
 
 .profile-name {
