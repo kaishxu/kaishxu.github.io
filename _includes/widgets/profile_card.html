@@ -1,53 +1,65 @@
-{% assign profile = site.data.profile %}
-<section class="home-intro{% if profile.portrait_url %} home-intro-with-portrait{% endif %}" aria-labelledby="profile-name">
-    <h1 class="home-name" id="profile-name">
-        {{ profile.primary_name | escape }}
-        {% if profile.secondary_name %}<span lang="zh">{{ profile.secondary_name | escape }}</span>{% endif %}
-    </h1>
+<div class="row">
+    <div class="col">
+        <div class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-5">
+                <div class="row">
+                    <div class="col">
+                        {% if site.data.profile.portrait_url %}
+                        <!-- When the screen is wider than md, float the portrait on the right -->
+                        <div class="figure float-right ml-4 mb-4 d-none d-md-block">
+                            <img 
+                                src="{{ site.data.profile.portrait_url | relative_url }}" 
+                                class="figure-img img-fluid rounded portrait-photo" 
+                                style="height: 200px;"
+                                data-toggle="tooltip" 
+                                data-placement="top" 
+                                title="{{ site.data.profile.portrait_caption }}">
+                        </div>
+                        {% endif %}
 
-    {% if profile.portrait_url %}
-    <img class="home-portrait" src="{{ profile.portrait_url | relative_url }}"
-         alt="Portrait of {{ profile.primary_name | escape }}" title="{{ profile.portrait_caption | escape }}">
-    {% endif %}
+                        <div class="d-flex">
+                            <div class="h1 font-weight-normal profile-name">
+                                {{ site.data.profile.primary_name_html | default: site.data.profile.primary_name }} <small style="font-size: 0.6em; font-family: '宋体', SimSun, serif; font-weight: 300;">{{ site.data.profile.secondary_name }}</small>
+                            </div>
+                            {% if site.data.profile.portrait_url %}
+                            <div class="ml-auto d-md-none">
+                                <a target="_blank" href="{{ site.data.profile.portrait_url | relative_url }}">
+                                    <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="height: 48px;" alt="Portrait">
+                                </a>
+                            </div>
+                            {% endif %}
+                        </div>
+                        <div class="text-profile-position">
+                            {% for position in site.data.profile.positions %}
+                            {% if position.logo -%}
+                            <img src="{{ position.logo | relative_url }}" alt="Logo" class="inline-badge"/>
+                            {%- endif %}
+                            {{ position.name }}<br/>
+                            {% endfor %}
+                        </div>
+                        <div class="text-profile-bio mt-3" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
+                            {{ site.data.profile.short_bio }}
+                        </div>
+                    </div>
+        
+                </div>
 
-    <div class="home-intro-copy">
-        {% for position in profile.positions %}
-        <p class="home-bio">
-            {% if position.logo %}<img class="inline-badge" src="{{ position.logo | relative_url }}" alt="">{% endif %}
-            {{ position.name }}
-        </p>
-        {% endfor %}
-        <p class="home-research-statement">{{ profile.research_statement | escape }}</p>
-        <p class="home-bio">{{ profile.short_bio }}</p>
-
-        <ul class="home-contact" aria-label="Contact and profiles">
-            {% if profile.email %}<li><a href="mailto:{{ profile.email | encode_email }}">Email</a></li>{% endif %}
-            {% if profile.cv_link %}<li><a href="{{ profile.cv_link | relative_url }}">CV</a></li>{% endif %}
-            {% if profile.gscholar %}
-                {% if profile.gscholar contains 'scholar.google' %}
-                    {% assign scholar_url = profile.gscholar %}
-                {% else %}
-                    {% assign scholar_url = 'https://scholar.google.com/citations?user=' | append: profile.gscholar %}
-                {% endif %}
-                <li><a href="{{ scholar_url | escape }}">Google Scholar</a></li>
-            {% endif %}
-            {% if profile.github %}<li><a href="https://github.com/{{ profile.github }}">GitHub</a></li>{% endif %}
-            {% if profile.twitter %}<li><a href="https://x.com/{{ profile.twitter }}">X</a></li>{% endif %}
-            {% if profile.academic_email %}<li><a href="mailto:{{ profile.academic_email | encode_email }}">PolyU email</a></li>{% endif %}
-            {% if profile.wechat_qrcode %}<li><a href="#modal-wechat" data-toggle="modal">WeChat</a></li>{% endif %}
-        </ul>
+            </div>
+        </div>        
     </div>
-</section>
+</div>
 
-{% if profile.wechat_qrcode %}
+{% if site.data.profile.wechat_qrcode %}
 <div class="modal fade" id="modal-wechat" tabindex="-1" aria-hidden="true">
     <div class="modal-dialog modal-sm">
         <div class="modal-content">
             <div class="modal-body p-0">
-                <img src="{{ profile.wechat_qrcode | relative_url }}" class="img-fluid" alt="WeChat QR code">
+                <img src="{{ site.data.profile.wechat_qrcode | relative_url }}" class="img-fluid">
             </div>
-            {% if profile.wechat_prompt %}
-            <div class="modal-body p-1">{{ profile.wechat_prompt }}</div>
+            {% if site.data.profile.wechat_prompt %}
+            <div class="modal-body p-1">
+                {{ site.data.profile.wechat_prompt }}
+            </div>
             {% endif %}
             <div class="modal-footer">
                 <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>

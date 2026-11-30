@@ -1,5 +1,6 @@
 primary_name: "Kaishuai Xu"
-secondary_name: "许凯帅"
+primary_name_html: "<strong>Kaishuai</strong> XU"
+secondary_name: "(许凯帅)"
 navbar_name: "> Kaishuai Xu"
 
 # positions:
@@ -9,7 +10,6 @@ navbar_name: "> Kaishuai Xu"
 
 
 email: "xu.kaishuai@gmail.com"
-academic_email: "kaishuaii.xu@connect.polyu.hk"
 cv_link: "/kaishxu_cv.pdf"
 gscholar: qfJ9u80AAAAJ  # This is an example, replace it with your own Google Scholar ID
 github: kaishxu
@@ -20,11 +20,25 @@ twitter: xukaish  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
 # orcid: 0000-0000-0000-0000
 
-research_statement: >-
-  I study how to make LLM agents reason more reliably and efficiently, and how to build medical dialogue systems that follow clinical reasoning.
-
+short_bio_text_justify: false
 short_bio: >-
-  I received my Ph.D. from <a href="https://www.polyu.edu.hk/">The Hong Kong Polytechnic University</a>, where I was a member of the <a href="https://polyunlp.github.io/">PolyU NLP Group</a> and was advised by Prof. <a href="https://www4.comp.polyu.edu.hk/~cswjli/">Maggie Wenjie Li</a>. Feel free to reach out to talk about research or collaboration.
+  <p>
+    <span class="bio-emoji">✉️</span> xu.kaishuai (at) gmail.com<br>
+    <span class="bio-emoji">✉️</span> kaishuaii.xu (at) connect.polyu.hk
+  </p>
+  <p>
+    I received my Ph.D. from <a href="https://www.polyu.edu.hk/" target="_blank">The Hong Kong Polytechnic University</a>, where I was a member of the <a href="https://polyunlp.github.io/" target="_blank">PolyU NLP Group</a>, advised by Prof. <a href="https://www4.comp.polyu.edu.hk/~cswjli/" target="_blank">Maggie, Wenjie Li</a>.
+  </p>
+  <p>
+    I am working on <strong>LLM applications</strong>. Especially, I focus on the following directions:
+  </p>
+  <ul>
+    <li><strong>Agentic Reasoning</strong>: Focusing on reliable and efficient reasoning for LLM agents (<a href="https://aclanthology.org/2025.acl-long.1506/" target="_blank">RISE@ACL'25</a>, <a href="https://aclanthology.org/2025.findings-acl.494/" target="_blank">ARJudge@ACL'25 Findings</a>, <a href="https://arxiv.org/abs/2505.19187" target="_blank">LIMOPro@NeurIPS'25</a>, and <a href="https://arxiv.org/abs/2610.33645" target="_blank">PreView@arXiv</a>).</li>
+    <li><strong>Medical AI</strong>: Focusing on clinician-like medical dialogue systems (<a href="https://aclanthology.org/2023.findings-acl.423/" target="_blank">DFMed@ACL'23 Findings</a>, <a href="https://aclanthology.org/2024.findings-acl.406/" target="_blank">Emulation@ACL'24 Findings</a>, and <a href="https://aclanthology.org/2025.findings-emnlp.1110/" target="_blank">RAR<sup>2</sup>@EMNLP'25 Findings</a>).</li>
+  </ul>
+  <p>
+    <em>🔥🔥 Feel free to reach out if you are interested in working together or just want to chat!</em>
+  </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
 portrait_caption: >-
