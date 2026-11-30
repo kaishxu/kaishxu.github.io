@@ -80,6 +80,14 @@ h1, h2, h3, h4, h5, h6,
     font-size: 2.25rem;
 }
 
+.portrait-photo {
+    width: clamp(220px, 22vw, 320px);
+}
+
+.portrait-photo-mobile {
+    width: clamp(88px, 24vw, 128px);
+}
+
 /* Inline links carry a calmer navy than Bootstrap's default #007bff. */
 a {
     color: #264fa3;
