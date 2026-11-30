@@ -45,9 +45,26 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .text-profile-bio {
+    --bio-link-color: #264fa3;
+    --bio-link-line: rgba(38, 79, 163, .4);
     /* font-family: "Raleway"; */
     font-weight: 400;
     font-size: 1.125rem;
+}
+
+.text-profile-bio a:any-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--bio-link-line);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .18em;
+    transition: color .15s ease, text-decoration-color .15s ease;
+}
+
+.text-profile-bio a:any-link:hover,
+.text-profile-bio a:any-link:focus {
+    color: var(--bio-link-color);
+    text-decoration-color: currentColor;
 }
 
 .profile-name {
@@ -430,6 +447,11 @@ html[data-theme="dark"] a {
 html[data-theme="dark"] a:hover,
 html[data-theme="dark"] a:focus {
     color: #cddcf6;
+}
+
+html[data-theme="dark"] .text-profile-bio {
+    --bio-link-color: #a8c0e8;
+    --bio-link-line: rgba(168, 192, 232, .5);
 }
 
 html[data-theme="dark"] .nav-pills .nav-link.active,
