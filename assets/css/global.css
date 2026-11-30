@@ -121,6 +121,7 @@ a:focus {
 
 .navbar {
     opacity: 0.95;
+    border-bottom: 1px solid #e3e6e9;
 }
 
 /* Make navbar_name extra bold */
