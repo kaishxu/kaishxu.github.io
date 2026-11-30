@@ -137,8 +137,55 @@ a:focus {
 }
 
 .navbar {
+    --navbar-link-color: #41474e;
+    --navbar-current-color: #212529;
+    --navbar-accent: #264fa3;
     opacity: 0.95;
     border-bottom: 1px solid #e3e6e9;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--navbar-link-color);
+    font-weight: 600;
+    transition: color .15s ease;
+}
+
+.navbar-light .navbar-nav .nav-link[aria-current="page"] {
+    color: var(--navbar-current-color);
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus-visible {
+    color: var(--navbar-accent);
+}
+
+.navbar-nav .nav-link > span {
+    position: relative;
+    display: inline-block;
+}
+
+.navbar-nav .nav-link > span::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -.15rem;
+    height: 2px;
+    background-color: var(--navbar-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .24s ease-out;
+}
+
+.navbar-nav .nav-link[aria-current="page"] > span::after,
+.navbar-nav .nav-link:hover > span::after,
+.navbar-nav .nav-link:focus-visible > span::after {
+    transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-light .navbar-nav .nav-link,
+    .navbar-nav .nav-link > span::after {
+        transition: none;
+    }
 }
 
 /* Make navbar_name extra bold */
@@ -413,18 +460,15 @@ html[data-theme="dark"] .shadow-sm {
 
 html[data-theme="dark"] .navbar,
 html[data-theme="dark"] .navbar.bg-light {
+    --navbar-link-color: #cbd3de;
+    --navbar-current-color: #ffffff;
+    --navbar-accent: #a8c0e8;
     background-color: #1b1f26 !important;
     border-bottom: 1px solid #262b33;
 }
 
-html[data-theme="dark"] .navbar-brand,
-html[data-theme="dark"] .navbar-light .navbar-nav .nav-link {
+html[data-theme="dark"] .navbar-brand {
     color: #cbd3de;
-}
-
-html[data-theme="dark"] .navbar-light .navbar-nav .nav-link:hover,
-html[data-theme="dark"] .navbar-light .navbar-nav .active > .nav-link {
-    color: #ffffff;
 }
 
 html[data-theme="dark"] .navbar-toggler {
