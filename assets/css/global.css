@@ -146,7 +146,6 @@ a:focus {
 
 .navbar-light .navbar-nav .nav-link {
     color: var(--navbar-link-color);
-    font-weight: 600;
     transition: color .15s ease;
 }
 
