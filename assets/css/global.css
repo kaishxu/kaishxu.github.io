@@ -153,6 +153,12 @@ a:focus {
     font-size: calc(var(--content-font-size) - .125rem);
 }
 
+.publication-action,
+.publication-item .publication-links,
+.publication-years {
+    font-size: 1rem;
+}
+
 .publication-links,
 .publication-action {
     --animated-link-color: var(--link-hover-color);
