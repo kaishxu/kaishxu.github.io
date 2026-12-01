@@ -134,6 +134,19 @@ a:focus {
     font-size: calc(var(--content-font-size) - .125rem);
 }
 
+.publication-links {
+    --link-underline-color: transparent;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.125rem;
+}
+
+.publication-links a:any-link {
+    color: var(--link-hover-color);
+    font-weight: 600;
+}
+
 /* The one-paragraph summary stays tucked away so the list reads as a compact
    index; hovering (or tabbing into) a row unfolds it. Devices without a
    hovering pointer, such as phones and tablets, keep it open instead. */

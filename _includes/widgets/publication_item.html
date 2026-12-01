@@ -9,7 +9,7 @@
     {% endif %}
     <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
     <p class="mt-0 mb-0 small">{{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
-    <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
+    <p class="small mb-0 publication-links">
         {% for link in item.links %}
             {%- if link[1].url -%}
                 {% assign href = link[1].url %}
@@ -18,10 +18,10 @@
                 {% assign href = link[1] %}
                 {% assign target = '_blank' %}
             {%- endif -%}
-            <a href="{{ href | escape }}"{% if target %} target="{{ target | escape }}"{% endif %}{% if target == '_blank' %} rel="noopener"{% endif %}>[{{ link[0] | escape }}]</a>
+            <a href="{{ href | escape }}"{% if target %} target="{{ target | escape }}"{% endif %}{% if target == '_blank' %} rel="noopener"{% endif %}>{{ link[0] | escape }}</a>
         {% endfor %}
         {% if include.hide_cover and item.cover %}
-        <a class="d-md-none" href="{{ cover_full | relative_url }}" data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}">[Figure]</a>
+        <a class="d-md-none" href="{{ cover_full | relative_url }}" data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}">Figure</a>
         {% endif %}
     </p>
     {% if item.abstract %}
