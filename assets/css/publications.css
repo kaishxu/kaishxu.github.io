@@ -45,7 +45,7 @@ html[data-theme="dark"] .publication-index {
 .publication-entry {
     display: grid;
     grid-template-columns: clamp(10rem, 21vw, 16.5rem) minmax(0, 1fr);
-    align-items: center;
+    align-items: start;
     gap: clamp(1rem, 3vw, 2rem);
 }
 
