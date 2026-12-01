@@ -37,7 +37,7 @@
 }
 
 :root {
-    --content-font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+    --content-font-size: 1rem;
     --content-text-color: #3c4043;
     --accent-blue-rgb: 0, 123, 255;
     --accent-blue: rgb(var(--accent-blue-rgb));
@@ -201,10 +201,6 @@ a:focus {
 .publication-item .small {
     font-size: var(--content-font-size);
     color: var(--content-text-color);
-}
-
-.publication-item .pub-abstract .small {
-    font-size: calc(var(--content-font-size) - .125rem);
 }
 
 .publication-action,
