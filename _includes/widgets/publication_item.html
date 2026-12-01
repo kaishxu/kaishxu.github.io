@@ -1,13 +1,6 @@
 {%- assign item = include.item -%}
 {%- assign cover_full = item.enlarge | default: item.cover -%}
 {%- assign title = item.title_html | default: item.title -%}
-{%- capture publication_abstract -%}
-    {% if item.abstract %}
-    <div class="pub-abstract">
-        <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
-    </div>
-    {% endif %}
-{%- endcapture -%}
 {%- capture publication_text -%}
     {% if include.hide_cover %}
     <h5 class="mt-0 mb-1 font-weight-normal">{{ title }}</h5>
@@ -16,7 +9,6 @@
     {% endif %}
     <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
     <p class="mt-0 mb-0 small">{{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
-    {% if include.hide_cover %}{{ publication_abstract }}{% endif %}
     <p class="small pb-0 mb-0 lh-125 text-muted abstract-links">
         {% for link in item.links %}
             {%- if link[1].url -%}
@@ -32,7 +24,11 @@
         <a class="d-md-none" href="{{ cover_full | relative_url }}" data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}">[Figure]</a>
         {% endif %}
     </p>
-    {% unless include.hide_cover %}{{ publication_abstract }}{% endunless %}
+    {% if item.abstract %}
+    <div class="pub-abstract">
+        <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
+    </div>
+    {% endif %}
 {%- endcapture -%}
 
 {% if include.hide_cover %}
