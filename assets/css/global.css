@@ -155,7 +155,6 @@ a:focus {
 
 .publication-links :is(a:any-link, .publication-abstract-toggle) {
     color: var(--link-hover-color);
-    font-weight: 600;
 }
 
 /* Selected Publications opens summaries on row hover or keyboard focus. */
