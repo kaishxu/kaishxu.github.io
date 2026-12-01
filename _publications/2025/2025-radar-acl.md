@@ -3,6 +3,7 @@ title:          "RADAR: Enhancing Radiology Report Generation with Supplementary
 date:           2025-07-01 00:00:00 +0800
 selected:       false
 pub:            "The 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)"
+pub_short:      "ACL 2025"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Main Proceedings</span>'
 pub_date:       ""
 abstract: >-

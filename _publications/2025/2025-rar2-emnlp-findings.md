@@ -4,6 +4,7 @@ title_html:     "RAR<sup>2</sup>: Retrieval-Augmented Medical Reasoning via Thou
 date:           2025-11-01 00:00:00 +0800
 selected:       true
 pub:            "Findings of the Association for Computational Linguistics: EMNLP 2025"
+pub_short:      "EMNLP 2025 · Findings"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Findings</span>'
 pub_date:       ""
 abstract: >-
