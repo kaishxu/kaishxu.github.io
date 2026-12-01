@@ -4,7 +4,7 @@
         <h2 class="h5 mb-0" id="home-publications">
             {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star" aria-hidden="true"></i> Selected Recent Publications{% endif %}
         </h2>
-        <a class="ml-auto pl-3" href="{{ 'publications' | relative_url }}">View all</a>
+        <a class="ml-auto pl-3 link-underline" href="{{ 'publications' | relative_url }}">View all</a>
     </div>
     {% for item in publications limit:include.limit %}
         {% include widgets/publication_item.html item=item hide_cover=true %}

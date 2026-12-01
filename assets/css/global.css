@@ -70,6 +70,19 @@ a.external-link.text-body:is(:hover, :focus) {
     color: var(--link-hover-color) !important;
 }
 
+a.link-underline:any-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--link-underline-color);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .14em;
+}
+
+a.link-underline:any-link:is(:hover, :focus) {
+    color: var(--link-hover-color);
+    text-decoration-color: currentColor;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     :is(.text-profile-bio a, a.external-link):any-link {
         transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
