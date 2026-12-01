@@ -23,15 +23,19 @@
         {{ position.name }}<br/>
         {% endfor %}
     </div>
-    <div class="text-profile-bio mt-3" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
+    <div class="mt-3 d-md-flex">
+        <div class="text-profile-bio flex-grow-1" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
+            {{ site.data.profile.short_bio }}
+        </div>
         {% if site.data.profile.portrait_url %}
-        <img src="{{ portrait_url }}"
-             class="float-right ml-4 d-none d-md-block img-fluid rounded portrait-photo"
-             alt="Portrait of {{ site.data.profile.primary_name | escape }}"
-             data-toggle="tooltip" data-placement="top"
-             title="{{ site.data.profile.portrait_caption }}">
+        <div class="profile-portrait ml-4 d-none d-md-block">
+            <img src="{{ portrait_url }}"
+                 class="rounded portrait-photo"
+                 alt="Portrait of {{ site.data.profile.primary_name | escape }}"
+                 data-toggle="tooltip" data-placement="top"
+                 title="{{ site.data.profile.portrait_caption }}">
+        </div>
         {% endif %}
-        {{ site.data.profile.short_bio }}
     </div>
 </section>
 

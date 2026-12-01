@@ -48,6 +48,7 @@ h1, h2, h3, h4, h5, h6,
 .text-profile-bio {
     /* font-family: "Raleway"; */
     font-weight: 400;
+    min-width: 0;
 }
 
 :is(.text-profile-bio a, a.external-link):any-link {
@@ -96,14 +97,27 @@ a.link-underline:any-link:is(:hover, :focus) {
     font-size: 2.25rem;
 }
 
+.profile-portrait {
+    position: relative;
+    flex: 0 0 clamp(11rem, 18vw, 16rem);
+}
+
 .portrait-photo {
-    width: clamp(220px, 22vw, 320px);
-    aspect-ratio: 1;
-    object-fit: cover;
+    position: absolute;
+    top: 0;
+    right: 0;
+    max-width: 100%;
+    max-height: calc(100% - .25rem);
 }
 
 .portrait-photo-mobile {
     width: clamp(88px, 24vw, 128px);
+}
+
+@media (min-width: 768px) {
+    .text-profile-bio > :last-child {
+        margin-bottom: 0;
+    }
 }
 
 /* Inline links carry a calmer navy than Bootstrap's default #007bff. */
