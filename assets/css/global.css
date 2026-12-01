@@ -2,8 +2,10 @@
 :root {
     --content-font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
     --content-text-color: #3c4043;
-    --link-hover-color: #264fa3;
-    --link-underline-color: rgba(38, 79, 163, .4);
+    --accent-blue-rgb: 0, 123, 255;
+    --accent-blue: rgb(var(--accent-blue-rgb));
+    --link-hover-color: var(--accent-blue);
+    --link-underline-color: rgba(var(--accent-blue-rgb), .4);
 }
 
 body {
@@ -54,7 +56,7 @@ h1, h2, h3, h4, h5, h6,
 :is(.text-profile-bio a, a.external-link):any-link {
     color: inherit;
     text-decoration: none;
-    background-image: linear-gradient(var(--link-hover-color), var(--link-hover-color)),
+    background-image: linear-gradient(var(--accent-blue), var(--accent-blue)),
                       linear-gradient(var(--link-underline-color), var(--link-underline-color));
     background-position: left bottom;
     background-repeat: no-repeat;
@@ -121,21 +123,15 @@ a.link-underline:any-link:is(:hover, :focus) {
     }
 }
 
-/* Inline links carry a calmer navy than Bootstrap's default #007bff. */
-a {
-    color: #264fa3;
-}
-
+a,
 a:hover,
 a:focus {
-    color: #1b3a7f;
+    color: var(--link-hover-color);
 }
 
-/* The year selector is a link list too, so its selected pill follows the
-   same colour instead of staying Bootstrap blue. */
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
-    background-color: #264fa3;
+    background-color: var(--accent-blue);
 }
 
 .text-profile-bio,
@@ -201,7 +197,6 @@ a:focus {
 .navbar {
     --navbar-link-color: #41474e;
     --navbar-current-color: #212529;
-    --navbar-accent: #264fa3;
     opacity: 0.95;
     border-bottom: 1px solid #e3e6e9;
 }
@@ -217,7 +212,7 @@ a:focus {
 
 .navbar-light .navbar-nav .nav-link:hover,
 .navbar-light .navbar-nav .nav-link:focus-visible {
-    color: var(--navbar-accent);
+    color: var(--link-hover-color);
 }
 
 .navbar-nav .nav-link > span {
@@ -230,7 +225,7 @@ a:focus {
     position: absolute;
     inset: auto 0 -.15rem;
     height: 2px;
-    background-color: var(--navbar-accent);
+    background-color: var(--accent-blue);
     transform: scaleX(0);
     transform-origin: left;
     transition: transform .24s ease-out;
@@ -369,7 +364,7 @@ div.lazy {
 /* Blinking cursor animation for navbar_name */
 .blinking-cursor::after {
     content: '丨';
-    color: #007bff;
+    color: var(--accent-blue);
     font-weight: 800;
     animation: blink 1s infinite;
     margin-left: -9px;
@@ -494,8 +489,8 @@ html[data-theme="dark"] .dropdown-item[data-theme-choice="light"] .theme-item-ic
 /* ===== Dark theme ===== */
 html[data-theme="dark"] {
     --content-text-color: #c6ced9;
-    --link-hover-color: #a8c0e8;
-    --link-underline-color: rgba(168, 192, 232, .5);
+    --link-hover-color: #78a9ff;
+    --link-underline-color: rgba(var(--accent-blue-rgb), .5);
     color-scheme: dark;
     background-color: #15171c;
 }
@@ -526,7 +521,6 @@ html[data-theme="dark"] .navbar,
 html[data-theme="dark"] .navbar.bg-light {
     --navbar-link-color: #cbd3de;
     --navbar-current-color: #ffffff;
-    --navbar-accent: #a8c0e8;
     background-color: #1b1f26 !important;
     border-bottom: 1px solid #262b33;
 }
@@ -546,20 +540,6 @@ html[data-theme="dark"] .text-body {
 
 html[data-theme="dark"] .text-muted {
     color: #98a2b3 !important;
-}
-
-html[data-theme="dark"] a {
-    color: #a8c0e8;
-}
-
-html[data-theme="dark"] a:hover,
-html[data-theme="dark"] a:focus {
-    color: #cddcf6;
-}
-
-html[data-theme="dark"] .nav-pills .nav-link.active,
-html[data-theme="dark"] .nav-pills .show > .nav-link {
-    background-color: #2f5fb8;
 }
 
 html[data-theme="dark"] .border,
