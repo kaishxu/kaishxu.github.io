@@ -3,7 +3,6 @@ title:          "LIMOPro: Reasoning Refinement for Efficient and Effective Test-
 date:           2025-09-20 00:00:00 +0800
 selected:       false
 pub:            "The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)"
-pub_short:      "NeurIPS 2025 · Poster"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-danger">Poster</span>'
 pub_date:       ""
 abstract: >-

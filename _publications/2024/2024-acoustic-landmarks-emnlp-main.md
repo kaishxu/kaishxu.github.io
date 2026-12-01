@@ -3,7 +3,6 @@ title:          "When LLMs Meets Acoustic Landmarks: An Efficient Approach to In
 date:           2024-11-01 00:00:00 +0800
 selected:       false
 pub:            "The 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP 2024)"
-pub_short:      "EMNLP 2024"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-primary">Main Proceedings</span>'
 pub_date:       ""
 abstract: >-

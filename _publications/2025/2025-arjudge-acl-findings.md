@@ -3,7 +3,6 @@ title:          "Learning to Align Multi-Faceted Evaluation: A Unified and Robus
 date:           2025-07-01 00:00:00 +0800
 selected:       false
 pub:            "Findings of the Association for Computational Linguistics: ACL 2025"
-pub_short:      "ACL 2025 · Findings"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-warning">Findings</span>'
 pub_date:       ""
 abstract: >-
