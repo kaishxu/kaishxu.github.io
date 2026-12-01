@@ -1,11 +1,14 @@
 {% assign news = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
+{% assign previous_year = "" -%}
 
 <section class="home-news home-section" aria-labelledby="home-news">
     <h2 class="h5 mb-3" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
     {% for item in news %}
+    {% assign year = item.date | date: "%Y" %}
     <div class="d-flex{% unless forloop.last %} mb-2{% endunless %}">
         <div>{{ item.title }}</div>
-        <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+        <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic{% if year != previous_year %} news-year-start{% endif %}" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
     </div>
+    {% assign previous_year = year %}
     {% endfor %}
 </section>
