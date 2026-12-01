@@ -2,7 +2,7 @@
     --publication-muted: #535c68;
     --publication-label: #e9edf2;
     --publication-link: #264fa3;
-    --publication-divider: #ccd3dc;
+    --publication-divider: #e8eaed;
 
     padding: clamp(1rem, 3vw, 2.75rem) 0 2rem;
 }
@@ -11,7 +11,7 @@ html[data-theme="dark"] .publication-index {
     --publication-muted: #afb9c7;
     --publication-label: #252b34;
     --publication-link: #a8c0e8;
-    --publication-divider: #3f4854;
+    --publication-divider: #2b313b;
 }
 
 .publication-index-header {
@@ -61,7 +61,7 @@ html[data-theme="dark"] .publication-index {
 
     margin-top: var(--publication-divider-spacing);
     padding-top: var(--publication-divider-spacing);
-    border-top: 1px dashed var(--publication-divider);
+    border-top: 1px solid var(--publication-divider);
 }
 
 .publication-figure {
