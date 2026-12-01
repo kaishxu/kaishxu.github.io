@@ -5,7 +5,8 @@
 <section class="pt-4 clearfix" aria-labelledby="profile-name">
     <div class="d-flex">
         <h1 class="font-weight-normal profile-name" id="profile-name">
-            {{ site.data.profile.primary_name_html | default: site.data.profile.primary_name }} <small style="font-size: 0.6em; font-family: '宋体', SimSun, serif; font-weight: 300;">{{ site.data.profile.secondary_name }}</small>
+            {{ site.data.profile.primary_name_html | default: site.data.profile.primary_name }}
+            <small class="d-inline-block no-break" style="font-size: 0.6em; font-family: '宋体', SimSun, serif; font-weight: 300;">{{ site.data.profile.secondary_name }}</small>
         </h1>
         {% if site.data.profile.portrait_url %}
         <div class="ml-auto pl-2 flex-shrink-0 d-md-none">

@@ -187,12 +187,12 @@ a:focus {
 }
 
 .home-section {
-    margin-top: 2.5rem;
+    margin-top: 3.5rem;
 }
 
 @media (min-width: 768px) {
     .home-section {
-        margin-top: 4rem;
+        margin-top: 5rem;
     }
 }
 
