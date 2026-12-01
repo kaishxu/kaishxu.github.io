@@ -1,5 +1,6 @@
 @charset "utf-8";
 :root {
+    --content-font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
     --link-hover-color: #264fa3;
     --link-underline-color: rgba(38, 79, 163, .4);
 }
@@ -46,7 +47,6 @@ h1, h2, h3, h4, h5, h6,
 .text-profile-bio {
     /* font-family: "Raleway"; */
     font-weight: 400;
-    font-size: 1.125rem;
 }
 
 :is(.text-profile-bio a, a.external-link):any-link {
@@ -101,6 +101,9 @@ a.link-underline:any-link:is(:hover, :focus) {
 
 .portrait-photo {
     width: clamp(220px, 22vw, 320px);
+    aspect-ratio: 9 / 8;
+    object-fit: cover;
+    object-position: center bottom;
 }
 
 .portrait-photo-mobile {
@@ -124,8 +127,10 @@ a:focus {
     background-color: #264fa3;
 }
 
+.text-profile-bio,
+.home-news,
 .publication-item .small {
-    font-size: 0.9375rem;
+    font-size: var(--content-font-size);
 }
 
 /* The one-paragraph summary stays tucked away so the list reads as a compact

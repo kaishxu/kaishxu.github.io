@@ -1,6 +1,6 @@
 {% assign news = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
 
-<section class="mt-4 mt-md-5" aria-labelledby="home-news">
+<section class="home-news mt-4 mt-md-5" aria-labelledby="home-news">
     <h2 class="h5 mb-3" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
     {% for item in news %}
     <div class="mb-2 d-flex">
