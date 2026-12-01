@@ -1,4 +1,9 @@
 @charset "utf-8";
+:root {
+    --link-hover-color: #264fa3;
+    --link-underline-color: rgba(38, 79, 163, .4);
+}
+
 body {
     /* System UI stack: no webfont to download, Helvetica on macOS, Arial on Windows. */
     font-family: "Helvetica", "Helvetica Neue", Arial, sans-serif;
@@ -39,18 +44,16 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .text-profile-bio {
-    --bio-link-color: #264fa3;
-    --bio-link-line: rgba(38, 79, 163, .4);
     /* font-family: "Raleway"; */
     font-weight: 400;
     font-size: 1.125rem;
 }
 
-.text-profile-bio a:any-link {
+:is(.text-profile-bio a, a.external-link):any-link {
     color: inherit;
     text-decoration: none;
-    background-image: linear-gradient(var(--bio-link-color), var(--bio-link-color)),
-                      linear-gradient(var(--bio-link-line), var(--bio-link-line));
+    background-image: linear-gradient(var(--link-hover-color), var(--link-hover-color)),
+                      linear-gradient(var(--link-underline-color), var(--link-underline-color));
     background-position: left bottom;
     background-repeat: no-repeat;
     background-size: 0 2px, 100% 1px;
@@ -58,20 +61,23 @@ h1, h2, h3, h4, h5, h6,
     box-decoration-break: clone;
 }
 
-.text-profile-bio a:any-link:hover,
-.text-profile-bio a:any-link:focus {
-    color: var(--bio-link-color);
+:is(.text-profile-bio a, a.external-link):any-link:is(:hover, :focus) {
+    color: var(--link-hover-color);
     background-size: 100% 2px, 100% 1px;
 }
 
+a.external-link.text-body:is(:hover, :focus) {
+    color: var(--link-hover-color) !important;
+}
+
 @media (prefers-reduced-motion: no-preference) {
-    .text-profile-bio a:any-link {
+    :is(.text-profile-bio a, a.external-link):any-link {
         transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
     }
 }
 
 @media (forced-colors: active) {
-    .text-profile-bio a:any-link {
+    :is(.text-profile-bio a, a.external-link):any-link {
         text-decoration: underline;
     }
 }
@@ -440,6 +446,8 @@ html[data-theme="dark"] .dropdown-item[data-theme-choice="light"] .theme-item-ic
 
 /* ===== Dark theme ===== */
 html[data-theme="dark"] {
+    --link-hover-color: #a8c0e8;
+    --link-underline-color: rgba(168, 192, 232, .5);
     color-scheme: dark;
     background-color: #15171c;
 }
@@ -499,11 +507,6 @@ html[data-theme="dark"] a {
 html[data-theme="dark"] a:hover,
 html[data-theme="dark"] a:focus {
     color: #cddcf6;
-}
-
-html[data-theme="dark"] .text-profile-bio {
-    --bio-link-color: #a8c0e8;
-    --bio-link-line: rgba(168, 192, 232, .5);
 }
 
 html[data-theme="dark"] .nav-pills .nav-link.active,
