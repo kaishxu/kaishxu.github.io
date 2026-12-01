@@ -255,6 +255,16 @@ a:focus {
     border-bottom: 1px solid #e3e6e9;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    [data-scroll-navbar] {
+        transition: transform .22s ease;
+    }
+
+    [data-scroll-navbar].navbar-is-hidden {
+        transform: translateY(-100%);
+    }
+}
+
 .navbar-light .navbar-nav .nav-link {
     color: var(--navbar-link-color);
     transition: color .15s ease;
