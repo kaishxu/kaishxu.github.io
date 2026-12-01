@@ -1,5 +1,5 @@
 // aHR0cHM6Ly9naXRodWIuY29tL2x1b3N0MjYvYWNhZGVtaWMtaG9tZXBhZ2U=
-document.querySelectorAll('a[href]').forEach(function (link) {
+document.querySelectorAll('a[href]:not(.navbar-social a)').forEach(function (link) {
     if ((link.protocol === 'https:' || link.protocol === 'http:') && link.origin !== window.location.origin) {
         link.classList.add('external-link');
     }
