@@ -38,7 +38,7 @@
         })();
     </script>
 </head>
-<body class="bg-light" {{ page.body_attr }}>
+<body {{ page.body_attr }}>
     {% include navbar.html %}
     <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">

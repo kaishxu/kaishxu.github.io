@@ -13,6 +13,7 @@ body {
     font-family: "Helvetica", "Helvetica Neue", Arial, sans-serif;
     font-weight: 400;
     padding-top: 5.0rem;
+    background-color: #fff;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -150,12 +151,12 @@ a:focus {
 }
 
 .home-section {
-    margin-top: 2rem;
+    margin-top: 2.5rem;
 }
 
 @media (min-width: 768px) {
     .home-section {
-        margin-top: 3.5rem;
+        margin-top: 4rem;
     }
 }
 
@@ -212,6 +213,7 @@ a:focus {
     --navbar-link-color: #41474e;
     --navbar-current-color: #212529;
     opacity: 0.95;
+    background-color: #fff;
     border-bottom: 1px solid #e3e6e9;
 }
 
@@ -514,10 +516,6 @@ html[data-theme="dark"] body {
     color: #dfe3e9;
 }
 
-html[data-theme="dark"] .bg-light {
-    background-color: #15171c !important;
-}
-
 html[data-theme="dark"] .bg-white,
 html[data-theme="dark"] .card {
     background-color: #1b1f26 !important;
@@ -531,8 +529,7 @@ html[data-theme="dark"] .shadow-sm {
     box-shadow: 0 2px 6px rgba(0, 0, 0, .55) !important;
 }
 
-html[data-theme="dark"] .navbar,
-html[data-theme="dark"] .navbar.bg-light {
+html[data-theme="dark"] .navbar {
     --navbar-link-color: #cbd3de;
     --navbar-current-color: #ffffff;
     background-color: #1b1f26 !important;
