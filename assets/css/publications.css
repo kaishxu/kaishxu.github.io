@@ -1,7 +1,7 @@
 .publication-index {
     --publication-muted: #535c68;
 
-    padding: clamp(1rem, 3vw, 2.75rem) 0 2rem;
+    padding-bottom: 2rem;
 }
 
 html[data-theme="dark"] .publication-index {
