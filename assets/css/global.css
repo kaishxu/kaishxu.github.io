@@ -533,6 +533,10 @@ html[data-theme="dark"] .navbar-brand {
     color: #cbd3de;
 }
 
+html[data-theme="dark"] a.navbar-brand:is(:hover, :focus) {
+    color: var(--navbar-current-color);
+}
+
 html[data-theme="dark"] .navbar-toggler {
     color: #cbd3de;
     border-color: #39404b;
