@@ -24,7 +24,7 @@ html[data-theme="dark"] .publication-index {
 
 .publication-index-header h1 {
     margin: 0;
-    font-size: clamp(2.25rem, 5vw, 3.25rem);
+    font-size: 2.25rem;
     letter-spacing: -.035em;
 }
 
