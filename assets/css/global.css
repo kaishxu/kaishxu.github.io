@@ -250,8 +250,8 @@ a:focus {
 .navbar {
     --navbar-link-color: #41474e;
     --navbar-current-color: #212529;
-    opacity: 0.95;
-    background-color: #fff;
+    --navbar-background-opacity: .88;
+    background-color: rgba(255, 255, 255, var(--navbar-background-opacity));
     border-bottom: 1px solid #e3e6e9;
 }
 
@@ -523,7 +523,7 @@ html[data-theme="dark"] .shadow-sm {
 html[data-theme="dark"] .navbar {
     --navbar-link-color: #cbd3de;
     --navbar-current-color: #ffffff;
-    background-color: #000 !important;
+    background-color: rgba(0, 0, 0, var(--navbar-background-opacity)) !important;
     border-bottom: 1px solid #262626;
 }
 
