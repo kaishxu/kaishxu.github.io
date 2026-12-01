@@ -12,7 +12,7 @@ stylesheet: /assets/css/publications.css
         <h1>Publications</h1>
         <nav class="publication-years" aria-label="Jump to publication year">
             {% for year in pubs_by_year %}
-            <a href="#year-{{ year.name }}">{{ year.name }}</a>
+            <a class="publication-action" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
         </nav>
     </header>

@@ -25,7 +25,6 @@ html[data-theme="dark"] .publication-index {
     display: flex;
     flex-wrap: wrap;
     gap: .4rem 1.25rem;
-    font-variant-numeric: tabular-nums;
 }
 
 .publication-year {
@@ -37,7 +36,6 @@ html[data-theme="dark"] .publication-index {
     color: var(--publication-muted);
     font-size: 1.6875rem;
     font-weight: 400;
-    font-variant-numeric: tabular-nums;
     scroll-margin-top: 6rem;
 }
 
