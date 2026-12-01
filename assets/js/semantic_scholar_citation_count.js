@@ -32,7 +32,7 @@ let showSemanticScholarCitationCount = () => {
             const { citationCount } = JSON.parse(cachedData);
             const elements = document.querySelectorAll(`[data-semantic-scholar-id="${id}"]`);
             elements.forEach(element => {
-                element.innerHTML = `<a class="external-link" href="https://www.semanticscholar.org/paper/${id}" target="_blank" rel="noopener"><i class="ai ai-semantic-scholar"></i> ${parseInt(citationCount).toLocaleString()} citations</a>`;
+                element.innerHTML = `<a href="https://www.semanticscholar.org/paper/${id}" target="_blank" rel="noopener"><i class="ai ai-semantic-scholar"></i> ${parseInt(citationCount).toLocaleString()} citations</a>`;
             });
         }
     });

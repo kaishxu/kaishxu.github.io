@@ -53,7 +53,12 @@ h1, h2, h3, h4, h5, h6,
     min-width: 0;
 }
 
-:is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-action) {
+/* Site navigation uses relative URLs. Style outbound links before scripts load. */
+:is(
+    .text-profile-bio a:any-link,
+    a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
+    .publication-action
+) {
     color: var(--animated-link-color, inherit);
     text-decoration: none;
     background-image: linear-gradient(var(--accent-blue), var(--accent-blue)),
@@ -65,7 +70,11 @@ h1, h2, h3, h4, h5, h6,
     box-decoration-break: clone;
 }
 
-:is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-action):is(:hover, :focus) {
+:is(
+    .text-profile-bio a:any-link,
+    a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
+    .publication-action
+):is(:hover, :focus) {
     color: var(--link-hover-color);
     background-size: 100% 2px, 100% 1px;
 }
@@ -80,7 +89,11 @@ a.selected-publication-link:is(:hover, :focus) {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    :is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-action) {
+    :is(
+        .text-profile-bio a:any-link,
+        a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
+        .publication-action
+    ) {
         transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
     }
 
@@ -90,7 +103,11 @@ a.selected-publication-link:is(:hover, :focus) {
 }
 
 @media (forced-colors: active) {
-    :is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-action) {
+    :is(
+        .text-profile-bio a:any-link,
+        a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
+        .publication-action
+    ) {
         text-decoration: underline;
     }
 }

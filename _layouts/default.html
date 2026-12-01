@@ -26,6 +26,7 @@
         // Resolve the theme before first paint to avoid a flash of the wrong colour.
         // Stored mode: "auto" (follows the system), "dark" or "light". Default is auto.
         (function () {
+            document.documentElement.classList.add('js');
             try {
                 var mode = localStorage.getItem('theme') || 'auto';
                 var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;

@@ -26,4 +26,4 @@ stylesheet: /assets/css/publications.css
     </section>
     {% endfor %}
 </main>
-<script src="{{ '/assets/js/publication_abstracts.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script>{% include_relative assets/js/publication_abstracts.js %}</script>

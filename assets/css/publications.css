@@ -89,6 +89,14 @@ html[data-theme="dark"] .publication-index {
     transition: none;
 }
 
+@media screen and (hover: hover) and (min-width: 768px) {
+    .js .publication-index:not(.publication-abstracts-ready) .pub-abstract {
+        grid-template-rows: 0fr;
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
 @media (max-width: 575.98px) {
     .publication-entry {
         grid-template-columns: minmax(0, 1fr);
