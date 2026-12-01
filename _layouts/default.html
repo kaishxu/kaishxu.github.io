@@ -13,7 +13,7 @@
     <!-- <link rel="shortcut icon" href="{{ '/assets/images/favicon.ico?v=M44lzPylqQ' | relative_url }}"> -->
 
     <link rel="preload" href="{{ '/assets/fonts/inter/inter-normal-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-    {% if page.navbar_title == 'Home' %}
+    {% if page.navbar_title == 'Home' or page.navbar_title == 'Publications' %}
     <link rel="preload" href="{{ '/assets/fonts/inter/inter-italic-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     {% endif %}
 
@@ -27,25 +27,10 @@
     {% if page.stylesheet %}
     <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}?v={{ asset_version }}">
     {% endif %}
-    <script>
-        // Resolve the theme before first paint to avoid a flash of the wrong colour.
-        // Stored mode: "auto" (follows the system), "dark" or "light". Default is auto.
-        (function () {
-            document.documentElement.classList.add('js');
-            try {
-                var mode = localStorage.getItem('theme') || 'auto';
-                var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-                document.documentElement.setAttribute('data-theme-mode', mode);
-                if (mode === 'dark' || (mode === 'auto' && systemDark)) {
-                    document.documentElement.setAttribute('data-theme', 'dark');
-                }
-            } catch (e) {}
-        })();
-    </script>
+    <script>{% include theme.js %}</script>
 </head>
 <body {{ page.body_attr }}>
     {% include navbar.html %}
-    <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
         {{content}}
     </div>
