@@ -53,7 +53,7 @@ h1, h2, h3, h4, h5, h6,
     min-width: 0;
 }
 
-:is(.text-profile-bio a, a.external-link):any-link {
+:is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-abstract-toggle) {
     color: inherit;
     text-decoration: none;
     background-image: linear-gradient(var(--accent-blue), var(--accent-blue)),
@@ -65,7 +65,7 @@ h1, h2, h3, h4, h5, h6,
     box-decoration-break: clone;
 }
 
-:is(.text-profile-bio a, a.external-link):any-link:is(:hover, :focus) {
+:is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-abstract-toggle):is(:hover, :focus) {
     color: var(--link-hover-color);
     background-size: 100% 2px, 100% 1px;
 }
@@ -84,13 +84,13 @@ a.link-underline:any-link:is(:hover, :focus) {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-    :is(.text-profile-bio a, a.external-link):any-link {
+    :is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-abstract-toggle) {
         transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
     }
 }
 
 @media (forced-colors: active) {
-    :is(.text-profile-bio a, a.external-link):any-link {
+    :is(.text-profile-bio a:any-link, a.external-link:any-link, .publication-abstract-toggle) {
         text-decoration: underline;
     }
 }
@@ -153,14 +153,12 @@ a:focus {
     gap: .25rem 1.125rem;
 }
 
-.publication-links a:any-link {
+.publication-links :is(a:any-link, .publication-abstract-toggle) {
     color: var(--link-hover-color);
     font-weight: 600;
 }
 
-/* The one-paragraph summary stays tucked away so the list reads as a compact
-   index; hovering (or tabbing into) a row unfolds it. Devices without a
-   hovering pointer, such as phones and tablets, keep it open instead. */
+/* Selected Publications opens summaries on row hover or keyboard focus. */
 .pub-abstract {
     display: grid;
     grid-template-rows: 1fr;
@@ -173,13 +171,13 @@ a:focus {
 }
 
 @media (hover: hover) and (min-width: 768px) {
-    .pub-abstract {
+    .publication-item:not(.publication-entry) .pub-abstract {
         grid-template-rows: 0fr;
         opacity: 0;
     }
 
-    .publication-item:hover .pub-abstract,
-    .publication-item:has(:focus-visible) .pub-abstract {
+    .publication-item:not(.publication-entry):hover .pub-abstract,
+    .publication-item:not(.publication-entry):has(:focus-visible) .pub-abstract {
         grid-template-rows: 1fr;
         opacity: 1;
     }

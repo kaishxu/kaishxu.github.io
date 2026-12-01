@@ -72,6 +72,19 @@ html[data-theme="dark"] .publication-index {
     font-weight: 600;
 }
 
+.publication-abstract-toggle {
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.publication-entry .pub-abstract[inert] {
+    grid-template-rows: 0fr;
+    opacity: 0;
+}
+
 @media (max-width: 575.98px) {
     .publication-entry {
         grid-template-columns: minmax(0, 1fr);
