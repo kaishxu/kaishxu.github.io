@@ -117,10 +117,8 @@ a.selected-publication-link:is(:hover, :focus) {
     width: clamp(88px, 24vw, 128px);
 }
 
-@media (min-width: 768px) {
-    .text-profile-bio > :last-child {
-        margin-bottom: 0;
-    }
+.text-profile-bio > :last-child {
+    margin-bottom: 0;
 }
 
 a,
@@ -132,6 +130,16 @@ a:focus {
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
     background-color: var(--accent-blue);
+}
+
+.home-section {
+    margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+    .home-section {
+        margin-top: 3.5rem;
+    }
 }
 
 .text-profile-bio,
