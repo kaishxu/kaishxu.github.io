@@ -30,7 +30,7 @@
     </p>
 </div>
 {% else %}
-<article class="publication-entry">
+<article class="publication-entry publication-item">
     {% if item.cover %}
     <a class="pub-cover-link publication-figure" href="{{ cover_full | relative_url }}"
        data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}"
@@ -55,13 +55,12 @@
         </p>
         <h3 class="publication-title">{{ title }}</h3>
         <p class="publication-authors">{% include widgets/author_list.html authors=item.authors %}</p>
-        {% if item.links %}<div class="publication-actions">{{ resource_links }}</div>{% endif %}
         {% if item.abstract %}
-        <details class="publication-abstract">
-            <summary>Abstract</summary>
+        <div class="pub-abstract">
             <p>{{ item.abstract }}</p>
-        </details>
+        </div>
         {% endif %}
+        {% if item.links %}<div class="publication-actions">{{ resource_links }}</div>{% endif %}
     </div>
 </article>
 {% endif %}
