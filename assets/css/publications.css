@@ -37,7 +37,8 @@ html[data-theme="dark"] .publication-index {
 .publication-year h2 {
     margin: 0 0 1.25rem;
     color: var(--publication-muted);
-    font-size: 1.125rem;
+    font-size: 1.6875rem;
+    font-weight: 400;
     font-variant-numeric: tabular-nums;
     scroll-margin-top: 6rem;
 }
