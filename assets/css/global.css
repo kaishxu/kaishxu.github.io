@@ -499,21 +499,21 @@ html[data-theme="dark"] {
     --link-hover-color: #78a9ff;
     --link-underline-color: rgba(var(--accent-blue-rgb), .5);
     color-scheme: dark;
-    background-color: #15171c;
+    background-color: #000;
 }
 
 html[data-theme="dark"] body {
-    background-color: #15171c !important;
+    background-color: #000 !important;
     color: #dfe3e9;
 }
 
 html[data-theme="dark"] .bg-white,
 html[data-theme="dark"] .card {
-    background-color: #1b1f26 !important;
+    background-color: #151515 !important;
 }
 
 html[data-theme="dark"] .card {
-    border-color: #272c35 !important;
+    border-color: #292929 !important;
 }
 
 html[data-theme="dark"] .shadow-sm {
@@ -523,8 +523,8 @@ html[data-theme="dark"] .shadow-sm {
 html[data-theme="dark"] .navbar {
     --navbar-link-color: #cbd3de;
     --navbar-current-color: #ffffff;
-    background-color: #1b1f26 !important;
-    border-bottom: 1px solid #262b33;
+    background-color: #000 !important;
+    border-bottom: 1px solid #262626;
 }
 
 html[data-theme="dark"] .navbar-brand {
