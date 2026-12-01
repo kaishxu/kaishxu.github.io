@@ -86,6 +86,10 @@ html[data-theme="dark"] .publication-index {
     opacity: 0;
 }
 
+.publication-index:not(.publication-abstracts-ready) .pub-abstract {
+    transition: none;
+}
+
 @media (max-width: 575.98px) {
     .publication-entry {
         grid-template-columns: minmax(0, 1fr);

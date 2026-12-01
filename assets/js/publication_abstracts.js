@@ -1,4 +1,5 @@
 const collapseAbstractsInitially = window.matchMedia('(hover: hover) and (min-width: 768px)').matches;
+const publicationIndex = document.querySelector('.publication-index');
 
 document.querySelectorAll('.publication-abstract-toggle').forEach(function (button) {
     const abstract = document.getElementById(button.getAttribute('aria-controls'));
@@ -34,3 +35,14 @@ document.querySelectorAll('.publication-abstract-toggle').forEach(function (butt
         }
     });
 });
+
+// Resolve the initial row heights before enabling summary animations.
+publicationIndex.getBoundingClientRect();
+publicationIndex.classList.add('publication-abstracts-ready');
+
+window.addEventListener('load', function () {
+    const fragment = window.location.hash.slice(1);
+    if (fragment.startsWith('paper-')) {
+        document.getElementById(fragment)?.scrollIntoView({ block: 'start' });
+    }
+}, { once: true });
