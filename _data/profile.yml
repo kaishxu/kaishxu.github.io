@@ -23,7 +23,7 @@ twitter: xukaish  # Do not include the '@' symbol
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I received my Ph.D. from <a href="https://www.polyu.edu.hk/" target="_blank">The Hong Kong Polytechnic University</a>, where I was a member of the <a href="https://polyunlp.github.io/" target="_blank">PolyU NLP Group</a>, advised by Prof. <a href="https://www4.comp.polyu.edu.hk/~cswjli/" target="_blank">Maggie, Wenjie Li</a>.
+    I received my Ph.D. from <a href="https://www.polyu.edu.hk/" target="_blank">The Hong Kong Polytechnic University</a>, where I was a member of the <a href="https://polyunlp.github.io/" target="_blank">PolyU <span class="no-break">NLP Group</span></a>, advised by Prof. <a href="https://www4.comp.polyu.edu.hk/~cswjli/" target="_blank">Maggie, Wenjie Li</a>.
   </p>
   <p>
     I am working on <strong>LLM applications</strong>. Especially, I focus on the following directions:
