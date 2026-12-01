@@ -451,14 +451,13 @@ div.lazy {
     transition: color .15s ease, background-color .15s ease;
 }
 
-.navbar-theme-toggle .fa-sun,
-html[data-theme="dark"] .navbar-theme-toggle .fa-moon {
+html:not([data-theme="dark"]) .navbar-theme-toggle .fa-moon,
+html[data-theme="dark"] .navbar-theme-toggle .fa-sun {
     display: none;
 }
 
-html[data-theme="dark"] .navbar-theme-toggle .fa-sun {
-    display: inline-block;
-    color: #f2be63;
+.navbar-theme-toggle .fa-sun {
+    color: #d98f2b;
 }
 
 .navbar-theme-toggle:hover,
