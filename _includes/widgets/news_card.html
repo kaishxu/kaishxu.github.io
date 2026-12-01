@@ -1,17 +1,11 @@
-{% assign news_by_year = site.news | sort: "date" | reverse | slice: 0, include.limit | group_by_exp: "item", "item.date | date: '%Y'" -%}
+{% assign news = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
 
-<div class="my-3 bg-white shadow-sm rounded-xl">
-    <h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-rss"></i> News</h6>
-    <div class="px-3 pb-1">
-        {% for year in news_by_year %}
-        <div class="py-1{% unless forloop.first %} border-top border-gray{% endunless %}">
-            {% for item in year.items %}
-            <div class="my-1 d-flex">
-                <div>{{ item.title }}</div>
-                <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
-            </div>
-            {% endfor %}
-        </div>
-        {% endfor %}
+<section class="mt-4 mt-md-5" aria-labelledby="home-news">
+    <h2 class="h5 mb-3" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
+    {% for item in news %}
+    <div class="mb-2 d-flex">
+        <div>{{ item.title }}</div>
+        <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
     </div>
-</div>
+    {% endfor %}
+</section>

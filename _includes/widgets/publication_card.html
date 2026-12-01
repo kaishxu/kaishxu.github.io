@@ -1,14 +1,12 @@
 {% assign publications = include.publications %}
-<div class="my-3 p-0 bg-white shadow-sm rounded-xl">
-    <h6 class="border-bottom border-gray p-3 mb-0">
-        {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star"></i> Selected Recent Publications{% endif %} 
-        <a href="{{ 'publications' | relative_url }}">(View all<i class="fas fa-angle-double-right"></i>)</a>
-    </h6>
+<section class="mt-4 mt-md-5" aria-labelledby="home-publications">
+    <div class="d-flex flex-wrap align-items-baseline mb-1">
+        <h2 class="h5 mb-0" id="home-publications">
+            {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star" aria-hidden="true"></i> Selected Recent Publications{% endif %}
+        </h2>
+        <a class="ml-auto pl-3" href="{{ 'publications' | relative_url }}">View all</a>
+    </div>
     {% for item in publications limit:include.limit %}
-        {% include widgets/publication_item.html item=item first=false last=false hide_cover=true %}
+        {% include widgets/publication_item.html item=item hide_bottom_border=true hide_cover=true %}
     {% endfor %}
-    <!-- <h6 class="d-block p-3 mt-0 text-right">
-        <a href="{{ 'publications' | relative_url }}">All publications <i class="fas fa-angle-double-right"></i></a>
-    </h6> -->
-</div>
-
+</section>
