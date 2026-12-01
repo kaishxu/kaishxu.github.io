@@ -1,6 +1,7 @@
 @charset "utf-8";
 :root {
     --content-font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+    --content-text-color: #3c4043;
     --link-hover-color: #264fa3;
     --link-underline-color: rgba(38, 79, 163, .4);
 }
@@ -66,10 +67,6 @@ h1, h2, h3, h4, h5, h6,
     background-size: 100% 2px, 100% 1px;
 }
 
-a.external-link.text-body:is(:hover, :focus) {
-    color: var(--link-hover-color) !important;
-}
-
 a.link-underline:any-link {
     color: inherit;
     text-decoration: underline;
@@ -127,9 +124,14 @@ a:focus {
 }
 
 .text-profile-bio,
-.home-news,
+.home-news > div,
 .publication-item .small {
     font-size: var(--content-font-size);
+    color: var(--content-text-color);
+}
+
+.publication-item .pub-abstract .small {
+    font-size: calc(var(--content-font-size) - .125rem);
 }
 
 /* The one-paragraph summary stays tucked away so the list reads as a compact
@@ -463,6 +465,7 @@ html[data-theme="dark"] .dropdown-item[data-theme-choice="light"] .theme-item-ic
 
 /* ===== Dark theme ===== */
 html[data-theme="dark"] {
+    --content-text-color: #c6ced9;
     --link-hover-color: #a8c0e8;
     --link-underline-color: rgba(168, 192, 232, .5);
     color-scheme: dark;
