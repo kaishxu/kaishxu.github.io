@@ -269,7 +269,6 @@ html[data-theme="dark"] .footer {
 .disclosure-panel {
     display: grid;
     grid-template-rows: 1fr;
-    transition: grid-template-rows 0.28s ease, opacity 0.22s ease;
 }
 
 .disclosure-panel > * {
@@ -287,8 +286,17 @@ html[data-theme="dark"] .footer {
     visibility: hidden;
 }
 
-html:not(.disclosures-ready) .disclosure-panel {
-    transition: none;
+@media screen and (prefers-reduced-motion: no-preference) {
+    .disclosures-ready .disclosure-panel {
+        transition-property: grid-template-rows, opacity;
+        transition-duration: .24s;
+        transition-timing-function: cubic-bezier(.2, .7, .3, 1);
+    }
+
+    .disclosures-ready .disclosure-panel[inert] {
+        transition-duration: .18s;
+        transition-timing-function: cubic-bezier(.4, 0, 1, 1);
+    }
 }
 
 .disclosure-body {
@@ -1021,8 +1029,7 @@ body.pub-lightbox-open {
 @media (prefers-reduced-motion: reduce) {
     .pub-cover-link img,
     .pub-cover-zoom,
-    .pub-lightbox-image,
-    .disclosure-panel {
+    .pub-lightbox-image {
         transition: none;
     }
 
