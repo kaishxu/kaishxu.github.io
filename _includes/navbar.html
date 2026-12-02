@@ -61,11 +61,11 @@
             <i class="fas fa-fw fa-sun" aria-hidden="true"></i>
         </button>
 
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-menu-icon" aria-hidden="true"></span>
         </button>
 
-        <div class="collapse navbar-collapse" id="navbarResponsive">
+        <div class="navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
                 {% for item in site.data.navigation.pages %}
                 <li class="nav-item {% if item.name == page.navbar_title %}active{% endif %}">

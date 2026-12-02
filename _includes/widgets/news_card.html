@@ -24,7 +24,7 @@
                     {{ item.title }}
                 {%- endif -%}
             </div>
-            <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic{% if year != previous_year %} news-year-start{% endif %}" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+            <time class="ml-auto align-self-start pl-3 text-muted no-break font-italic{% if year != previous_year %} news-year-start{% endif %}" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
         </div>
         {% if paper_items != "" %}
         <div class="news-paper-panel disclosure-panel" id="{{ panel_id }}">
