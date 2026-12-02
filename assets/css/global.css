@@ -369,9 +369,8 @@ html[data-theme="dark"] .disclosure-body {
     }
 }
 
-/* Make navbar_name extra bold */
-.navbar-brand strong.blinking-cursor {
-    font-weight: 800; /* 最粗的字体权重 */
+.navbar-brand .blinking-cursor > strong {
+    font-weight: 800;
 }
 
 .navbar-social {

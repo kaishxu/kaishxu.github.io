@@ -54,7 +54,7 @@
             {% endif %}
         </div>
         {% else %}
-        <a class="navbar-brand" href="{{ '/' | relative_url }}"><strong class="blinking-cursor">{{site.data.profile.navbar_name}}</strong></a>
+        <a class="navbar-brand" href="{{ '/' | relative_url }}"><span class="blinking-cursor">{{ site.data.profile.navbar_name_html }}</span></a>
         {% endif %}
         <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
             <i class="fas fa-map"></i> Menu
