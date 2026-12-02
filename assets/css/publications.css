@@ -84,6 +84,7 @@ html[data-theme="dark"] .publication-index {
     padding-block: .125rem;
     padding-inline-start: .875rem;
     border-inline-start: 2px solid #e3e6e9;
+    text-align: justify;
 }
 
 html[data-theme="dark"] .pub-abstract-text {
