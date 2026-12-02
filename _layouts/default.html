@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>{{ page.title }} - {{ site.data.profile.navbar_name }}</title>
+    <title>{{ page.title | escape }} / {{ site.data.profile.primary_name | split: ' ' | first | escape }}</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="{{ '/assets/images/favicon-16x16.png?v=M44lzPylqQ' | relative_url }}" sizes="16x16">

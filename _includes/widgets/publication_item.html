@@ -30,7 +30,9 @@
     </p>
     {% if item.abstract %}
     <div class="pub-abstract" id="abstract-{{ publication_id }}">
-        <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
+        <div>
+            <p class="small pub-abstract-text">{{ item.abstract }}</p>
+        </div>
     </div>
     {% endif %}
     {% endunless %}

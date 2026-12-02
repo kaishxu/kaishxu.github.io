@@ -79,6 +79,17 @@ html[data-theme="dark"] .publication-index {
     cursor: pointer;
 }
 
+.pub-abstract-text {
+    margin: .5625rem 0 0;
+    padding-block: .125rem;
+    padding-inline-start: .875rem;
+    border-inline-start: 2px solid #e3e6e9;
+}
+
+html[data-theme="dark"] .pub-abstract-text {
+    border-inline-start-color: #303030;
+}
+
 .publication-entry .pub-abstract[inert] {
     grid-template-rows: 0fr;
     opacity: 0;
