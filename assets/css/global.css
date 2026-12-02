@@ -209,11 +209,9 @@ html[data-theme="dark"] .footer {
 }
 
 .footer-copyright {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
     padding-block: 1.25rem 1.5rem;
     font-size: .8125rem;
+    text-align: start;
 }
 
 .text-profile-bio,
