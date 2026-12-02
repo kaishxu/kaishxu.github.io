@@ -172,7 +172,7 @@ a.selected-publication-link:is(:hover, :focus) {
 }
 
 .portrait-photo-mobile {
-    width: clamp(88px, 24vw, 128px);
+    width: clamp(80px, 22vw, 116px);
 }
 
 .text-profile-bio > :last-child {

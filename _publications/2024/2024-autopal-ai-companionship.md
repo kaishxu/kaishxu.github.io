@@ -6,16 +6,10 @@ pub:            "arXiv preprint"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-secondary">Preprint</span>'
 pub_date:       "2024"
 abstract: >-
-  Previous research has demonstrated the potential of AI agents to act as companions that can provide constant
-  emotional support for humans. In this paper, we emphasize the necessity of autonomous adaptation in personal
-  AI companionship, an underexplored yet promising direction. Such adaptability is crucial as it can
-  facilitate more tailored interactions with users and allow the agent to evolve in response to users'
-  changing needs. However, imbuing agents with autonomous adaptability presents unique challenges, including
-  identifying optimal adaptations to meet users' expectations and ensuring a smooth transition during the
-  adaptation process. To address them, we devise a hierarchical framework, AutoPal, that enables controllable
-  and authentic adjustments to the agent's persona based on user interactions. A personamatching dataset is
-  constructed to facilitate the learning of optimal persona adaptations. Extensive experiments demonstrate the
-  effectiveness of AutoPal and highlight the importance of autonomous adaptability in AI companionship.
+  We introduce AutoPal, a hierarchical framework that makes controllable adjustments to an AI companion's
+  persona based on user interactions. We build a persona-matching dataset to train the agent to select
+  adaptations that fit the user. Our experiments demonstrate the value of autonomous persona adaptation for AI
+  companionship.
 cover:          /assets/images/covers/autopal.jpg
 authors:
   - Yi Cheng

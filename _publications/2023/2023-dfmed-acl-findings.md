@@ -7,18 +7,10 @@ pub_last:       ' <span class="badge badge-pill badge-publication badge-warning"
 pub_date:       ""
 # semantic_scholar_id: 11ac0b5634a282f1a0da204b98e7473d8b480dfb  # use this to retrieve citation count
 abstract: >-
-  Medical dialogue systems (MDS) aim to provide patients with medical services, such as diagnosis and
-  prescription. Since most patients cannot precisely describe their symptoms, dialogue understanding is
-  challenging for MDS. Previous studies mainly addressed this by extracting the mentioned medical entities as
-  critical dialogue history information. In this work, we argue that it is also essential to capture the
-  transitions of the medical entities and the doctor’s dialogue acts in each turn, as they help the
-  understanding of how the dialogue flows and enhance the prediction of the entities and dialogue acts to be
-  adopted in the following turn. Correspondingly, we propose a Dual Flow enhanced Medical (DFMed) dialogue
-  generation framework. It extracts the medical entities and dialogue acts used in the dialogue history and
-  models their transitions with an entity-centric graph flow and a sequential act flow, respectively. We
-  employ two sequential models to encode them and devise an interweaving component to enhance their
-  interactions. Experiments on two datasets demonstrate that our method exceeds baselines in both automatic
-  and manual evaluations.
+  We propose DFMed, a medical dialogue generation framework that models how medical entities and dialogue acts
+  change across turns using an entity-centric graph flow and a sequential act flow. Two sequential models
+  encode the flows, and an interweaving component connects them. On two datasets, DFMed outperforms baselines
+  in both automatic and human evaluations.
 cover:          /assets/images/covers/dfmed.jpg
 authors:
   - Kaishuai Xu
