@@ -200,15 +200,20 @@ a:focus {
     }
 }
 
-.footer-copyright {
+.footer {
     border-top: 1px solid #eef0f2;
-    padding-block: 1.25rem 1.5rem;
-    text-align: center;
-    font: .8125rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-html[data-theme="dark"] .footer-copyright {
+html[data-theme="dark"] .footer {
     border-top-color: #262626;
+}
+
+.footer-copyright {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 1.25rem 1.5rem;
+    font-size: .8125rem;
 }
 
 .text-profile-bio,

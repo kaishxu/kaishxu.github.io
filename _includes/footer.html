@@ -1,10 +1,11 @@
 <footer class="footer {% if page.navbar_title == 'Home' %}home-section{% else %}mt-3{% endif %}">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
         <div class="footer-copyright">
-            &copy; {{ "now" | date: "%Y" }} {{ site.data.profile.primary_name | escape }}
-            {% if site.data.display.footer_text and site.data.display.footer_text != "" %}
-            <div>{{ site.data.display.footer_text }}</div>
-            {% endif %}
+            <span>{{ site.data.profile.primary_name | escape }}</span>
+            <span class="no-break">&copy; {{ "now" | date: "%Y" }}</span>
         </div>
+        {% if site.data.display.footer_text and site.data.display.footer_text != "" %}
+        <div>{{ site.data.display.footer_text }}</div>
+        {% endif %}
     </div>
 </footer>
