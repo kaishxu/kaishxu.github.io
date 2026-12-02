@@ -536,7 +536,8 @@ html[data-theme="dark"] .navbar-theme-toggle .fa-sun {
     background-color: rgba(0, 0, 0, .07);
 }
 
-.navbar-theme-toggle:focus-visible {
+.navbar-theme-toggle:focus-visible,
+.navbar-toggler:focus-visible {
     outline: 2px solid #7aa2ff;
     outline-offset: 2px;
 }
@@ -548,8 +549,31 @@ html[data-theme="dark"] .navbar-theme-toggle .fa-sun {
 }
 
 @media (max-width: 575.98px) {
-    .navbar-toggler {
+    .navbar-theme-toggle {
         margin-left: auto;
+    }
+
+    .navbar-light .navbar-toggler {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        padding: 0;
+        border: 0;
+        color: var(--navbar-current-color);
+    }
+
+    .navbar-toggler:focus:not(:focus-visible) {
+        outline: 0;
+    }
+
+    .navbar-menu-icon {
+        width: 1.125rem;
+        height: 2px;
+        border-radius: 1px;
+        background-color: currentColor;
+        box-shadow: 0 -6px currentColor, 0 6px currentColor;
     }
 }
 
