@@ -2,7 +2,7 @@
 {% assign previous_year = "" -%}
 
 <section class="home-news home-section" aria-labelledby="home-news">
-    <h2 class="h5 mb-3" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
+    <h2 class="h5 mb-4" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
     {% for item in news %}
     {% assign year = item.date | date: "%Y" %}
     {%- capture paper_items -%}
