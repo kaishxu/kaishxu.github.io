@@ -289,7 +289,7 @@ html[data-theme="dark"] .footer {
 @media screen and (prefers-reduced-motion: no-preference) {
     .disclosures-ready .disclosure-panel {
         transition-property: grid-template-rows, opacity;
-        transition-duration: .24s;
+        transition-duration: .32s;
         transition-timing-function: cubic-bezier(.2, .7, .3, 1);
     }
 
