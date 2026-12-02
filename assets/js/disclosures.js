@@ -1,17 +1,17 @@
-const collapseAbstractsInitially = window.matchMedia('(hover: hover) and (min-width: 768px)').matches;
-const publicationIndex = document.querySelector('.publication-index');
+const desktopHover = window.matchMedia('(hover: hover) and (min-width: 768px)').matches;
 
-document.querySelectorAll('.publication-abstract-toggle').forEach(function (button) {
-    const abstract = document.getElementById(button.getAttribute('aria-controls'));
-    const entry = button.closest('.publication-entry');
+document.querySelectorAll('.disclosure-toggle').forEach(function (button) {
+    const panel = document.getElementById(button.getAttribute('aria-controls'));
+    const entry = button.closest('[data-disclosure]');
 
     function setExpanded(expanded) {
         button.setAttribute('aria-expanded', String(expanded));
-        abstract.toggleAttribute('inert', !expanded);
+        panel.toggleAttribute('inert', !expanded);
     }
 
-    setExpanded(!collapseAbstractsInitially);
+    setExpanded(button.hasAttribute('data-open-on-mobile') && !desktopHover);
     button.hidden = false;
+    button.disabled = false;
 
     button.addEventListener('pointerenter', function (event) {
         if (event.pointerType !== 'touch') {
@@ -36,9 +36,9 @@ document.querySelectorAll('.publication-abstract-toggle').forEach(function (butt
     });
 });
 
-// Resolve the initial row heights before enabling summary animations.
-publicationIndex.getBoundingClientRect();
-publicationIndex.classList.add('publication-abstracts-ready');
+// Resolve the initial row heights before enabling disclosure animations.
+document.documentElement.getBoundingClientRect();
+document.documentElement.classList.add('disclosures-ready');
 
 window.addEventListener('load', function () {
     const fragment = window.location.hash.slice(1);

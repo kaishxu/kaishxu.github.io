@@ -94,7 +94,8 @@ h1, h2, h3, h4, h5, h6,
 :is(
     .text-profile-bio a:any-link,
     a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
-    .publication-action
+    .publication-action,
+    .news-paper-toggle
 ) {
     color: var(--animated-link-color, inherit);
     text-decoration: none;
@@ -110,7 +111,8 @@ h1, h2, h3, h4, h5, h6,
 :is(
     .text-profile-bio a:any-link,
     a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
-    .publication-action
+    .publication-action,
+    .news-paper-toggle
 ):is(:hover, :focus) {
     color: var(--link-hover-color);
     background-size: 100% 2px, 100% 1px;
@@ -129,7 +131,8 @@ a.selected-publication-link:is(:hover, :focus) {
     :is(
         .text-profile-bio a:any-link,
         a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
-        .publication-action
+        .publication-action,
+        .news-paper-toggle
     ) {
         transition: background-size .28s cubic-bezier(.2, .7, .3, 1), color .15s ease;
     }
@@ -143,7 +146,8 @@ a.selected-publication-link:is(:hover, :focus) {
     :is(
         .text-profile-bio a:any-link,
         a:where([href^="https://" i], [href^="http://" i], [href^="//"]):not(.navbar-social a),
-        .publication-action
+        .publication-action,
+        .news-paper-toggle
     ) {
         text-decoration: underline;
     }
@@ -196,6 +200,17 @@ a:focus {
     }
 }
 
+.footer-copyright {
+    border-top: 1px solid #eef0f2;
+    padding-block: 1.25rem 1.5rem;
+    text-align: center;
+    font: .8125rem ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] .footer-copyright {
+    border-top-color: #262626;
+}
+
 .text-profile-bio,
 .home-news > div,
 .publication-item .small {
@@ -207,6 +222,14 @@ a:focus {
     text-decoration: underline var(--link-underline-color);
     text-decoration-thickness: 1px;
     text-underline-offset: .15em;
+}
+
+.news-paper-list {
+    list-style: none;
+}
+
+.news-paper-list li + li {
+    margin-top: .25rem;
 }
 
 .publication-action,
@@ -227,15 +250,48 @@ a:focus {
     gap: .25rem 1.125rem;
 }
 
-.pub-abstract {
+.disclosure-toggle {
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.disclosure-panel {
     display: grid;
     grid-template-rows: 1fr;
     transition: grid-template-rows 0.28s ease, opacity 0.22s ease;
 }
 
-.pub-abstract > * {
+.disclosure-panel > * {
     min-height: 0;
     overflow: hidden;
+}
+
+.disclosure-panel[inert],
+.js:not(.disclosures-ready) .news-paper-panel {
+    grid-template-rows: 0fr;
+    opacity: 0;
+}
+
+.js:not(.disclosures-ready) .news-paper-panel {
+    visibility: hidden;
+}
+
+html:not(.disclosures-ready) .disclosure-panel {
+    transition: none;
+}
+
+.disclosure-body {
+    margin: .5625rem 0 0;
+    padding-block: .125rem;
+    padding-inline-start: .875rem;
+    border-inline-start: 2px solid #e3e6e9;
+}
+
+html[data-theme="dark"] .disclosure-body {
+    border-inline-start-color: #303030;
 }
 
 /* Paper and PDF copies should carry the summaries even though the screen
@@ -862,7 +918,7 @@ body.pub-lightbox-open {
     .pub-cover-link img,
     .pub-cover-zoom,
     .pub-lightbox-image,
-    .pub-abstract {
+    .disclosure-panel {
         transition: none;
     }
 

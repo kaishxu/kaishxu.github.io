@@ -15,7 +15,7 @@
     {% unless include.hide_cover %}
     <p class="small mb-0 publication-links">
         {% if item.abstract %}
-        <button type="button" class="publication-abstract-toggle publication-action" aria-controls="abstract-{{ publication_id }}" aria-expanded="true" hidden>Abs</button>
+        <button type="button" class="publication-abstract-toggle publication-action disclosure-toggle" aria-controls="abstract-{{ publication_id }}" aria-expanded="true" data-open-on-mobile hidden>Abs</button>
         {% endif %}
         {% for link in item.links %}
             {%- if link[1].url -%}
@@ -29,9 +29,9 @@
         {% endfor %}
     </p>
     {% if item.abstract %}
-    <div class="pub-abstract" id="abstract-{{ publication_id }}">
+    <div class="pub-abstract disclosure-panel" id="abstract-{{ publication_id }}">
         <div>
-            <p class="small pub-abstract-text">{{ item.abstract }}</p>
+            <p class="small pub-abstract-text disclosure-body">{{ item.abstract }}</p>
         </div>
     </div>
     {% endif %}
@@ -43,7 +43,7 @@
     {{ publication_text }}
 </div>
 {% else %}
-<article class="publication-entry publication-item" id="paper-{{ publication_id }}">
+<article class="publication-entry publication-item" id="paper-{{ publication_id }}" data-disclosure>
     {% if item.cover %}
     <a class="pub-cover-link publication-figure" href="{{ cover_full | relative_url }}"
        data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}"

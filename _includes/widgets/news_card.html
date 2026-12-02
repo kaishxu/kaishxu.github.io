@@ -5,9 +5,34 @@
     <h2 class="h5 mb-3" id="home-news"><i class="fas fa-rss" aria-hidden="true"></i> News</h2>
     {% for item in news %}
     {% assign year = item.date | date: "%Y" %}
-    <div class="d-flex{% unless forloop.last %} mb-2{% endunless %}">
-        <div>{{ item.title }}</div>
-        <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic{% if year != previous_year %} news-year-start{% endif %}" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+    {%- capture paper_items -%}
+        {%- for paper_id in item.papers -%}
+            {%- assign paper = site.publications | where: "id", paper_id | first -%}
+            {%- if paper -%}
+                <li>{{ paper.title_html | default: paper.title }}</li>
+            {%- endif -%}
+        {%- endfor -%}
+    {%- endcapture %}
+    <div{% unless forloop.last %} class="mb-2"{% endunless %}{% if paper_items != "" %} data-disclosure{% endif %}>
+        <div class="d-flex">
+            <div>
+                {%- if paper_items != "" -%}
+                    {%- assign label = item.title | split: " " | slice: 0, 2 | join: " " -%}
+                    {%- assign panel_id = item.id | slugify | prepend: "papers-" -%}
+                    <button type="button" class="news-paper-toggle disclosure-toggle" aria-controls="{{ panel_id }}" aria-expanded="true" disabled>{{ label | escape }}</button>{{ item.title | remove_first: label }}
+                {%- else -%}
+                    {{ item.title }}
+                {%- endif -%}
+            </div>
+            <time class="ml-auto mt-auto pl-3 text-muted no-break font-italic{% if year != previous_year %} news-year-start{% endif %}" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %Y' }}</time>
+        </div>
+        {% if paper_items != "" %}
+        <div class="news-paper-panel disclosure-panel" id="{{ panel_id }}">
+            <div>
+                <ul class="news-paper-list disclosure-body">{{ paper_items }}</ul>
+            </div>
+        </div>
+        {% endif %}
     </div>
     {% assign previous_year = year %}
     {% endfor %}
