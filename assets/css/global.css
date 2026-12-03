@@ -578,16 +578,13 @@ html[data-theme="dark"] .navbar-theme-toggle .fa-sun {
 }
 
 @media (max-width: 575.98px) {
-    .navbar-theme-toggle {
-        margin-left: auto;
-    }
-
     .navbar-light .navbar-toggler {
         display: inline-flex;
         align-items: center;
         justify-content: center;
         width: 2.75rem;
         height: 2.75rem;
+        margin-left: auto;
         padding: 0;
         border: 0;
         color: var(--navbar-current-color);

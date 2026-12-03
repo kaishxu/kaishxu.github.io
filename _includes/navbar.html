@@ -56,13 +56,13 @@
         {% else %}
         <a class="navbar-brand" href="{{ '/' | relative_url }}"><span class="blinking-cursor">{{ site.data.profile.navbar_name_html }}</span></a>
         {% endif %}
+        <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-menu-icon" aria-hidden="true"></span>
+        </button>
+
         <button type="button" class="navbar-theme-toggle" data-theme-toggle aria-label="Switch color theme">
             <i class="fas fa-fw fa-moon" aria-hidden="true"></i>
             <i class="fas fa-fw fa-sun" aria-hidden="true"></i>
-        </button>
-
-        <button class="navbar-toggler" type="button" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-menu-icon" aria-hidden="true"></span>
         </button>
 
         <div class="navbar-collapse" id="navbarResponsive">
