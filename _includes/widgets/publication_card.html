@@ -1,7 +1,7 @@
 {% assign publications = include.publications %}
 <section class="home-section" aria-labelledby="home-publications">
     <div class="d-flex flex-wrap align-items-center home-list-header">
-        <h2 class="h4 mb-0 mr-3" id="home-publications">
+        <h2 class="h3 mb-0 mr-3" id="home-publications">
             {% if include.title %}{{ include.title }}{% else %}<i class="fas fa-star" aria-hidden="true"></i> Selected Recent Publications{% endif %}
         </h2>
         <a class="ml-auto publication-action" href="{{ 'publications' | relative_url }}">View all</a>
