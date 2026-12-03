@@ -244,15 +244,11 @@ html[data-theme="dark"] .footer {
     margin-top: .25rem;
 }
 
+.home-news > div,
+.publication-item .publication-metadata,
 .publication-action,
 .publication-item .publication-links,
 .publication-years {
-    font-size: 1rem;
-}
-
-.home-news > div,
-.home-section .publication-item .small,
-.home-section .publication-action {
     font-size: .9375rem;
 }
 

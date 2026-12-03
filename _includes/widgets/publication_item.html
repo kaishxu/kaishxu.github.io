@@ -10,8 +10,8 @@
     {% else %}
     <h3 class="h5 mt-0 mb-1 publication-title">{{ title }}</h3>
     {% endif %}
-    <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
-    <p class="mt-0 mb-0 small">{{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
+    <p class="mt-0 mb-0 small publication-metadata">{% include widgets/author_list.html authors=item.authors %}</p>
+    <p class="mt-0 mb-0 small publication-metadata">{{ item.pub_pre }}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} <span data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span></p>
     {% unless include.hide_cover %}
     <p class="small mb-0 publication-links">
         {% if item.abstract %}
