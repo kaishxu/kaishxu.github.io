@@ -250,6 +250,16 @@ html[data-theme="dark"] .footer {
     font-size: 1rem;
 }
 
+.home-news > div,
+.home-section .publication-item .small,
+.home-section .publication-action {
+    font-size: .9375rem;
+}
+
+.home-section .publication-action {
+    line-height: 22px;
+}
+
 .publication-links,
 .publication-action {
     --animated-link-color: var(--link-hover-color);
