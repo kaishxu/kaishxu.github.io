@@ -11,6 +11,7 @@ abstract: >-
   capturing different forms of each observation. ORGan outperforms prior methods in text quality and clinical
   efficacy.
 cover:          /assets/images/covers/organ.jpg
+cover_size:     [1730, 1228]
 authors:
   - Wenjun Hou
   - Kaishuai Xu*

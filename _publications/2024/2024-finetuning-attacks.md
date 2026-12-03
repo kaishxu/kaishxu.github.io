@@ -11,6 +11,7 @@ abstract: >-
   cross-model probing to compare Explicit Harmful Attacks (EHA) and Identity-Shifting Attacks (ISA). EHA strongly
   disrupts recognition, and the two attacks affect the later refusal stages through different mechanisms.
 cover:          /assets/images/covers/finetuning-attacks.jpg
+cover_size:     [2004, 720]
 authors:
   - Chak Tou Leong
   - Yi Cheng

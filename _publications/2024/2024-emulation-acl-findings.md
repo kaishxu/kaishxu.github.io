@@ -10,6 +10,7 @@ abstract: >-
   generate replies. It models the clinician's thought process to align replies with clinician preferences and
   provide explanations. Experiments on two datasets validate the approach.
 cover:          /assets/images/covers/emulation.jpg
+cover_size:     [2130, 946]
 authors:
   - Kaishuai Xu
   - Yi Cheng*

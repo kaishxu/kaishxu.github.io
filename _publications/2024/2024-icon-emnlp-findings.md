@@ -11,6 +11,7 @@ abstract: >-
   same attributes. Experiments on three public chest X-ray datasets show improvements in report consistency
   and accuracy.
 cover:          /assets/images/covers/icon.jpg
+cover_size:     [2012, 908]
 authors:
   - Wenjun Hou
   - Yi Cheng*

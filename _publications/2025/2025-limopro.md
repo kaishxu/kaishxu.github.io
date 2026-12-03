@@ -11,6 +11,7 @@ abstract: >-
   steps while preserving the core reasoning path. On AIME, AMC, and GPQA Diamond, models fine-tuned on the
   refined data improve accuracy by 0.9%–6.6% and use 3%–41% fewer tokens.
 cover:          /assets/images/covers/limopro.jpg
+cover_size:     [3483, 1795]
 authors:
   - Yang Xiao
   - Jiashuo Wang

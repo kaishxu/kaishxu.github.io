@@ -11,6 +11,7 @@ abstract: >-
   question–hint pairs that capture broader scene context. SCAN achieves state-of-the-art performance on three
   public surgical VQA datasets.
 cover:          /assets/images/covers/scan.jpg
+cover_size:     [1694, 704]
 authors:
   - Wenjun Hou
   - Yi Cheng*

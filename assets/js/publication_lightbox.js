@@ -18,24 +18,6 @@
         var isOpen = false;
         var lastFocused = null;
 
-        document.querySelectorAll('.publication-thumbnail > img').forEach(function (image) {
-            function fitThumbnail() {
-                if (!image.naturalHeight) return;
-
-                var thumbnail = image.parentElement;
-                var ratio = image.naturalWidth / image.naturalHeight;
-                var width = Math.min(1, ratio / (8 / 5));
-                thumbnail.style.setProperty('--thumbnail-ratio', ratio);
-                thumbnail.style.setProperty('--thumbnail-width', (width * 100) + '%');
-                thumbnail.parentElement.classList.toggle('pub-cover-side-fill', width < 1);
-            }
-
-            image.addEventListener('load', fitThumbnail);
-            if (image.complete) {
-                fitThumbnail();
-            }
-        });
-
         function setHint(text) {
             if (hintEl) {
                 hintEl.textContent = text;

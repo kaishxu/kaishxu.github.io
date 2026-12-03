@@ -12,6 +12,7 @@ abstract: >-
   on mixed preference pairs and design two test-time scaling strategies. RAR<sup>2</sup> outperforms RAG
   baselines with and without fine-tuning on several biomedical question answering datasets.
 cover:          /assets/images/covers/rar2.jpg
+cover_size:     [2222, 1144]
 authors:
   - Kaishuai Xu
   - Wenjun Hou*

@@ -11,6 +11,7 @@ abstract: >-
   knowledge retrieval and response generation. We validate IADDx on two datasets and show how intermediate
   results and graph-based diagnosis paths explain its reasoning.
 cover:          /assets/images/covers/iaddx.jpg
+cover_size:     [1622, 798]
 authors:
   - Kaishuai Xu
   - Wenjun Hou

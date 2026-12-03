@@ -10,6 +10,7 @@ abstract: >-
   supplementary knowledge to generate radiology reports. On MIMIC-CXR, CheXpert-Plus, and IU X-ray, RADAR
   outperforms state-of-the-art LLMs in language quality and clinical accuracy.
 cover:          /assets/images/covers/radar.jpg
+cover_size:     [1766, 1106]
 authors:
   - Wenjun Hou
   - Yi Cheng*

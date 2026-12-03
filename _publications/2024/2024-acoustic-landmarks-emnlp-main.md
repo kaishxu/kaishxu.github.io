@@ -10,6 +10,7 @@ abstract: >-
   use speech cues for depression detection. On DAIC-WOZ, the approach achieves state-of-the-art results
   compared with the audio-text baselines evaluated in the study.
 cover:          /assets/images/covers/acoustic-landmarks.jpg
+cover_size:     [2094, 654]
 authors:
   - Xiangyu Zhang
   - Hexin Liu

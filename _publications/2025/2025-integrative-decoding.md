@@ -11,6 +11,7 @@ abstract: >-
   self-consistency into token selection. ID improves factuality across models, with gains on TruthfulQA
   (+11.2%), Biographies (+15.4%), and LongFact (+8.5%).
 cover:          /assets/images/covers/integrative-decoding.jpg
+cover_size:     [2106, 1058]
 authors:
   - Yi Cheng
   - Xiao Liang

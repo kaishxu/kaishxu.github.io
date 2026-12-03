@@ -11,6 +11,7 @@ abstract: >-
   crop centers. Across five benchmarks, PreView improves average grounding accuracy for Qwen3-VL-2B,
   OS-Atlas-4B, and Qwen3-VL-4B without further training the grounding models.
 cover:          /assets/images/covers/preview.jpg
+cover_size:     [1400, 1536]
 authors:
   - Wenjun Hou
   - Kaishuai Xu

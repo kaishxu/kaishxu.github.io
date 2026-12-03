@@ -12,6 +12,7 @@ abstract: >-
   encode the flows, and an interweaving component connects them. On two datasets, DFMed outperforms baselines
   in both automatic and human evaluations.
 cover:          /assets/images/covers/dfmed.jpg
+cover_size:     [2284, 806]
 authors:
   - Kaishuai Xu
   - Wenjun Hou*

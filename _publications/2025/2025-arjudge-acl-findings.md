@@ -11,6 +11,7 @@ abstract: >-
   both analysis types. A tuning-free Refiner combines the analyses into a final judgment. ARJudge outperforms
   existing fine-tuned evaluators in effectiveness and robustness.
 cover:          /assets/images/covers/arjudge.jpg
+cover_size:     [1802, 902]
 authors:
   - Kaishuai Xu
   - Tiezheng Yu

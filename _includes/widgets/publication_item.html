@@ -48,10 +48,8 @@
     <a class="pub-cover-link publication-figure" href="{{ cover_full | relative_url }}"
        data-pub-lightbox data-pub-lightbox-title="{{ item.title | escape }}"
        aria-label="View figure at full size: {{ item.title | escape }}">
-        <span class="publication-thumbnail">
-            <img src="{{ item.cover | relative_url }}" alt="" loading="lazy" decoding="async">
-            <span class="pub-cover-zoom" aria-hidden="true"><i class="fas fa-expand"></i></span>
-        </span>
+        <img src="{{ item.cover | relative_url }}" alt="" loading="lazy" decoding="async"{% if item.cover_size %} width="{{ item.cover_size[0] }}" height="{{ item.cover_size[1] }}"{% endif %}>
+        <span class="pub-cover-zoom" aria-hidden="true"><i class="fas fa-expand"></i></span>
     </a>
     {% else %}
     <svg class="publication-figure bubble-visual-hash" data-bubble-visual-hash="{{ item.id }}" viewBox="0 0 300 200" aria-hidden="true"></svg>

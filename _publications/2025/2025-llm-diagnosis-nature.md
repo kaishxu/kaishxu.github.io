@@ -10,6 +10,7 @@ abstract: >-
   literature, offer recommendations for applying and evaluating LLMs in diagnostic tasks, and outline
   directions for future research.
 cover:          /assets/images/covers/llm-diagnosis.jpg
+cover_size:     [1306, 1490]
 authors:
   - Shuang Zhou#
   - Zidu Xu

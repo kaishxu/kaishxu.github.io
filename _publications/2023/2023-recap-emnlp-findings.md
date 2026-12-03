@@ -11,6 +11,7 @@ abstract: >-
   records and the images. A disease progression graph and dynamic reasoning help select precise attributes for
   each observation and change. Experiments on two public datasets validate the approach.
 cover:          /assets/images/covers/recap.jpg
+cover_size:     [1710, 1056]
 authors:
   - Wenjun Hou
   - Yi Cheng*

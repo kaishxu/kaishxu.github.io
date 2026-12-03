@@ -11,6 +11,7 @@ abstract: >-
   adaptations that fit the user. Our experiments demonstrate the value of autonomous persona adaptation for AI
   companionship.
 cover:          /assets/images/covers/autopal.jpg
+cover_size:     [2184, 958]
 authors:
   - Yi Cheng
   - Wenge Liu

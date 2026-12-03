@@ -11,6 +11,7 @@ abstract: >-
   pairs for Direct Preference Optimization. With 4.5K training samples, RISE improves Qwen2-7B-Instruct by
   3.0% on GSM8K and 7.9% on MATH. Its error mitigation also extends to logical reasoning and code generation.
 cover:          /assets/images/covers/rise.jpg
+cover_size:     [2058, 892]
 authors:
   - Kaishuai Xu
   - Tiezheng Yu
