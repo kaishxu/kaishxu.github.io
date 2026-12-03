@@ -208,22 +208,10 @@ html[data-theme="dark"] .footer {
     border-top-color: #262626;
 }
 
-.footer-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: .25rem 1rem;
-    padding-block: .5rem .75rem;
-    font-size: .875rem;
-}
-
-.footer-top-link {
-    display: inline-flex;
-    align-items: center;
-    gap: .375rem;
-    min-height: 2.75rem;
-    color: inherit;
+.footer-copyright {
+    padding-block: 1.25rem 1.5rem;
+    font-size: .8125rem;
+    text-align: start;
 }
 
 .text-profile-bio,
