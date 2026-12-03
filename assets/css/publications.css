@@ -80,6 +80,10 @@ html[data-theme="dark"] .publication-figure.pub-cover-side-fill {
     background-color: #fff;
 }
 
+html[data-theme="dark"] .pub-cover-side-fill .publication-thumbnail {
+    position: static;
+}
+
 html[data-theme="dark"] .publication-thumbnail img {
     border-radius: inherit;
 }
