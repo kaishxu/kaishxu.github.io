@@ -13,7 +13,7 @@
             {%- endif -%}
         {%- endfor -%}
     {%- endcapture %}
-    <div{% unless forloop.last %} class="mb-2"{% endunless %}{% if paper_items != "" %} data-disclosure{% endif %}>
+    <div{% if paper_items != "" %} data-disclosure{% endif %}>
         <div class="d-flex">
             <div>
                 {%- if paper_items != "" -%}

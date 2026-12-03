@@ -230,6 +230,10 @@ html[data-theme="dark"] .footer {
     margin-bottom: 25px;
 }
 
+.home-news > div + div {
+    margin-top: .75rem;
+}
+
 .news-year-start {
     text-decoration: underline var(--link-underline-color);
     text-decoration-thickness: 1px;
