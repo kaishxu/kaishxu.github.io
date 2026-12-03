@@ -73,6 +73,10 @@ html[data-theme="dark"] .publication-figure.pub-cover-link {
     justify-content: center;
 }
 
+html[data-theme="dark"] .publication-figure.pub-cover-side-fill {
+    background-color: #fff;
+}
+
 html[data-theme="dark"] .publication-figure img {
     width: auto;
     height: auto;

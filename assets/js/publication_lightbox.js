@@ -18,6 +18,19 @@
         var isOpen = false;
         var lastFocused = null;
 
+        document.querySelectorAll('.publication-figure.pub-cover-link > img').forEach(function (thumbnail) {
+            function updateSideFill() {
+                var hasSideMargins = thumbnail.naturalHeight > 0 &&
+                    thumbnail.naturalWidth / thumbnail.naturalHeight < 8 / 5;
+                thumbnail.parentElement.classList.toggle('pub-cover-side-fill', hasSideMargins);
+            }
+
+            thumbnail.addEventListener('load', updateSideFill);
+            if (thumbnail.complete) {
+                updateSideFill();
+            }
+        });
+
         function setHint(text) {
             if (hintEl) {
                 hintEl.textContent = text;
