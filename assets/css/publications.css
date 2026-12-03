@@ -59,7 +59,16 @@ html[data-theme="dark"] .publication-index {
     background-color: transparent;
 }
 
-.publication-figure img {
+.publication-thumbnail {
+    position: relative;
+    display: block;
+    width: var(--thumbnail-width, 100%);
+    aspect-ratio: var(--thumbnail-ratio, 8 / 5);
+    margin-inline: auto;
+    border-radius: inherit;
+}
+
+.publication-thumbnail img {
     width: 100%;
     height: 100%;
     object-fit: contain;
@@ -67,21 +76,11 @@ html[data-theme="dark"] .publication-index {
     transform-origin: center top;
 }
 
-html[data-theme="dark"] .publication-figure.pub-cover-link {
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-}
-
 html[data-theme="dark"] .publication-figure.pub-cover-side-fill {
     background-color: #fff;
 }
 
-html[data-theme="dark"] .publication-figure img {
-    width: auto;
-    height: auto;
-    max-width: 100%;
-    max-height: 100%;
+html[data-theme="dark"] .publication-thumbnail img {
     border-radius: inherit;
 }
 
