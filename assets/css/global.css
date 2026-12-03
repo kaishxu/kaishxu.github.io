@@ -226,12 +226,12 @@ html[data-theme="dark"] .footer {
     line-height: 1.6;
 }
 
-.home-news > h2 {
+.home-list-header {
     margin-bottom: 25px;
 }
 
 .home-news > div + div {
-    margin-top: .75rem;
+    margin-top: 1rem;
 }
 
 .news-year-start {

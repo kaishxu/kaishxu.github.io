@@ -39,7 +39,7 @@
 {%- endcapture -%}
 
 {% if include.hide_cover %}
-<div class="publication-item pt-3{% unless include.last %} pb-3{% endunless %}">
+<div class="publication-item{% unless include.first %} pt-3{% endunless %}{% unless include.last %} pb-3{% endunless %}">
     {{ publication_text }}
 </div>
 {% else %}
