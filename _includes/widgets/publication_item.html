@@ -15,7 +15,7 @@
     {% unless include.hide_cover %}
     <p class="small mb-0 publication-links">
         {% if item.abstract %}
-        <button type="button" class="publication-abstract-toggle publication-action disclosure-toggle" aria-controls="abstract-{{ publication_id }}" aria-expanded="true" data-open-on-mobile hidden>Abs</button>
+        <button type="button" class="publication-abstract-toggle publication-action disclosure-toggle" aria-controls="abstract-{{ publication_id }}" aria-expanded="true" hidden>Abs</button>
         {% endif %}
         {% for link in item.links %}
             {%- if link[1].url -%}

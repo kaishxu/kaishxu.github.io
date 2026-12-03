@@ -1,5 +1,3 @@
-const desktopHover = window.matchMedia('(hover: hover) and (min-width: 768px)').matches;
-
 document.querySelectorAll('.disclosure-toggle').forEach(function (button) {
     const panel = document.getElementById(button.getAttribute('aria-controls'));
     const entry = button.closest('[data-disclosure]');
@@ -9,7 +7,7 @@ document.querySelectorAll('.disclosure-toggle').forEach(function (button) {
         panel.toggleAttribute('inert', !expanded);
     }
 
-    setExpanded(button.hasAttribute('data-open-on-mobile') && !desktopHover);
+    setExpanded(false);
     button.hidden = false;
     button.disabled = false;
 

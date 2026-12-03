@@ -76,14 +76,6 @@ svg.publication-figure {
     text-align: justify;
 }
 
-@media screen and (hover: hover) and (min-width: 768px) {
-    .js:not(.disclosures-ready) .pub-abstract {
-        grid-template-rows: 0fr;
-        opacity: 0;
-        visibility: hidden;
-    }
-}
-
 @media (max-width: 575.98px) {
     .publication-entry {
         grid-template-columns: minmax(0, 1fr);
