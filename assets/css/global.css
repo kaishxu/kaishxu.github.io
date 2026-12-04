@@ -163,6 +163,11 @@ a.selected-publication-link:is(:hover, :focus) {
     margin-left: 2rem;
 }
 
+.portrait-photo,
+.portrait-photo-mobile {
+    border-radius: .375rem;
+}
+
 .portrait-photo {
     position: absolute;
     top: 0;
