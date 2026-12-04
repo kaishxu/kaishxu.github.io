@@ -1,11 +1,13 @@
 .publication-index {
     --publication-muted: #535c68;
+    --publication-divider: #e3e6e9;
 
     padding-bottom: 2rem;
 }
 
 html[data-theme="dark"] .publication-index {
     --publication-muted: #afb9c7;
+    --publication-divider: #262626;
 }
 
 .publication-index-header {
@@ -77,8 +79,23 @@ svg.publication-figure {
 }
 
 @media (max-width: 575.98px) {
+    .publication-year + .publication-year,
+    .publication-entry + .publication-entry {
+        border-top: 1px solid var(--publication-divider);
+    }
+
+    .publication-year + .publication-year {
+        margin-top: 1rem;
+        padding-top: 1rem;
+    }
+
     .publication-entry {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .publication-entry + .publication-entry {
+        margin-top: .875rem;
+        padding-top: .875rem;
     }
 
     .publication-figure {
